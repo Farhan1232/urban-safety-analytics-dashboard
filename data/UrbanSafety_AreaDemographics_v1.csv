@@ -1,0 +1,9 @@
+Area,Population,Area_Size_km2,Police_Stations,Hospitals,Risk_Classification
+Downtown,54000,12.4,5,4,Urban_Core
+North Zone,38500,18.2,3,3,Residential
+South Zone,47200,22.1,4,4,Suburban
+East Side,31600,15.6,2,2,Industrial
+West End,43800,19.0,4,3,Residential
+Riverside,27800,10.8,2,1,Urban_Core
+Midtown,50100,14.3,4,4,Urban_Core
+Industrial Belt,22400,26.7,2,2,Industrial

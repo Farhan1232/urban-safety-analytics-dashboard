@@ -1,0 +1,781 @@
+Call_ID,Incident_ID,Call_Category,Response_Time_Minutes,Area,Call_Date,Resolution_Status
+CALL00001,INC00181,Medical,11,East Side,2026-02-23,Referred
+CALL00002,INC00431,Medical,10,North Zone,2025-08-16,Resolved
+CALL00003,INC00950,Police,6,Midtown,2026-01-28,Resolved
+CALL00004,INC01180,Police,13,East Side,2026-06-23,Resolved
+CALL00005,INC00052,Fire,18,West End,2025-04-17,Resolved
+CALL00006,INC01004,Medical,8,North Zone,2025-05-05,Resolved
+CALL00007,INC00069,Police,13,West End,2026-03-23,Resolved
+CALL00008,INC00892,Medical,9,South Zone,2026-05-20,Unresolved
+CALL00009,INC00458,Police,9,West End,2025-05-24,Unresolved
+CALL00010,INC00394,Police,14,East Side,2025-01-19,Resolved
+CALL00011,INC01185,Police,15,North Zone,2025-05-29,Resolved
+CALL00012,INC00274,Police,9,Downtown,2026-03-17,Resolved
+CALL00013,INC00071,Medical,8,Downtown,2026-06-05,Resolved
+CALL00014,INC01056,Fire,11,Downtown,2026-06-02,Unresolved
+CALL00015,INC00619,Medical,4,Midtown,2025-01-20,Referred
+CALL00016,INC00140,Police,11,West End,2025-11-19,Unresolved
+CALL00017,INC01035,Police,12,West End,2026-05-03,Resolved
+CALL00018,INC00946,Police,11,South Zone,2025-05-02,Unresolved
+CALL00019,INC01108,Medical,11,South Zone,2025-12-31,Resolved
+CALL00020,INC00599,Police,9,North Zone,2026-02-18,Resolved
+CALL00021,INC00873,Police,6,Downtown,2025-10-06,Referred
+CALL00022,INC00809,Medical,9,Downtown,2026-06-14,Resolved
+CALL00023,INC00293,Police,11,Midtown,2025-05-09,Resolved
+CALL00024,INC00443,Medical,6,Midtown,2025-11-18,Resolved
+CALL00025,INC00175,Medical,13,North Zone,2026-05-09,Referred
+CALL00026,INC00535,Medical,8,North Zone,2025-02-28,Resolved
+CALL00027,INC00688,Fire,13,Downtown,2025-01-09,Resolved
+CALL00028,INC00605,Police,11,North Zone,2025-11-11,Resolved
+CALL00029,INC01086,Medical,13,Industrial Belt,2026-06-04,Resolved
+CALL00030,INC00151,Police,14,East Side,2026-01-22,Resolved
+CALL00031,INC00698,Police,9,Midtown,2025-05-28,Referred
+CALL00032,INC00753,Medical,8,South Zone,2026-01-29,Resolved
+CALL00033,INC00894,Medical,5,North Zone,2025-07-28,Resolved
+CALL00034,INC00900,Police,11,Downtown,2025-11-09,Resolved
+CALL00035,INC00239,Medical,7,Riverside,2025-06-03,Referred
+CALL00036,INC00992,Police,8,Downtown,2025-06-07,Resolved
+CALL00037,INC00301,Police,9,Downtown,2026-03-27,Resolved
+CALL00038,INC00971,Police,14,North Zone,2026-03-20,Referred
+CALL00039,INC00832,Medical,7,Midtown,2026-04-11,Resolved
+CALL00040,INC01172,Medical,6,Midtown,2026-02-27,Resolved
+CALL00041,INC00719,Police,11,South Zone,2026-05-16,Resolved
+CALL00042,INC01012,Police,11,West End,2026-04-02,Resolved
+CALL00043,INC00525,Police,6,Midtown,2025-03-08,Resolved
+CALL00044,INC00005,Medical,7,Downtown,2026-03-09,Unresolved
+CALL00045,INC00689,Police,11,West End,2026-03-12,Resolved
+CALL00046,INC00171,Police,12,Downtown,2025-05-21,Resolved
+CALL00047,INC00123,Police,9,Riverside,2025-11-08,Resolved
+CALL00048,INC00031,Police,7,North Zone,2025-01-23,Unresolved
+CALL00049,INC00513,Medical,14,Riverside,2026-06-02,Unresolved
+CALL00050,INC01100,Police,11,Midtown,2026-05-19,Unresolved
+CALL00051,INC00300,Police,15,West End,2025-09-08,Resolved
+CALL00052,INC01085,Police,11,East Side,2026-04-16,Resolved
+CALL00053,INC00808,Police,12,South Zone,2026-02-04,Resolved
+CALL00054,INC00340,Medical,8,Downtown,2025-10-24,Resolved
+CALL00055,INC00195,Medical,10,West End,2026-06-18,Resolved
+CALL00056,INC00737,Police,11,West End,2025-02-10,Resolved
+CALL00057,INC01008,Police,6,North Zone,2026-02-03,Resolved
+CALL00058,INC00498,Medical,8,Industrial Belt,2026-05-24,Referred
+CALL00059,INC00318,Medical,12,North Zone,2026-01-14,Resolved
+CALL00060,INC00798,Police,18,Industrial Belt,2025-06-09,Unresolved
+CALL00061,INC00986,Medical,7,Midtown,2025-09-24,Resolved
+CALL00062,INC00947,Fire,16,Downtown,2026-06-11,Resolved
+CALL00063,INC01068,Medical,5,Midtown,2026-03-10,Resolved
+CALL00064,INC00007,Police,10,South Zone,2025-02-14,Unresolved
+CALL00065,INC00575,Police,6,Downtown,2025-12-19,Resolved
+CALL00066,INC01111,Police,8,Riverside,2026-01-07,Resolved
+CALL00067,INC00595,Police,12,North Zone,2026-06-18,Resolved
+CALL00068,INC00553,Medical,8,South Zone,2025-04-14,Resolved
+CALL00069,INC00355,Police,13,Downtown,2026-06-17,Resolved
+CALL00070,INC00096,Medical,11,South Zone,2026-03-09,Resolved
+CALL00071,INC00033,Police,11,Midtown,2025-09-01,Resolved
+CALL00072,INC00611,Medical,8,Downtown,2025-01-05,Resolved
+CALL00073,INC01019,Police,15,South Zone,2026-02-04,Unresolved
+CALL00074,INC00048,Police,9,North Zone,2025-11-04,Resolved
+CALL00075,INC00507,Medical,12,North Zone,2025-11-09,Unresolved
+CALL00076,INC01099,Police,9,Midtown,2026-04-20,Resolved
+CALL00077,INC00924,Police,17,Industrial Belt,2025-01-25,Resolved
+CALL00078,INC00751,Police,6,Riverside,2026-02-03,Resolved
+CALL00079,INC00135,Medical,9,North Zone,2025-01-22,Resolved
+CALL00080,INC00502,Police,9,Midtown,2025-02-07,Resolved
+CALL00081,INC01117,Fire,17,South Zone,2026-06-20,Resolved
+CALL00082,INC00315,Medical,9,Riverside,2026-06-16,Unresolved
+CALL00083,INC00240,Police,12,Downtown,2026-02-06,Resolved
+CALL00084,INC00954,Medical,7,West End,2026-04-27,Unresolved
+CALL00085,INC00885,Medical,10,Riverside,2025-05-20,Resolved
+CALL00086,INC00323,Medical,5,Downtown,2026-02-25,Resolved
+CALL00087,INC00053,Medical,12,Midtown,2025-06-10,Resolved
+CALL00088,INC00410,Police,14,South Zone,2025-01-06,Resolved
+CALL00089,INC00723,Police,15,West End,2026-01-24,Resolved
+CALL00090,INC01143,Police,10,Downtown,2025-12-01,Resolved
+CALL00091,INC00018,Fire,17,North Zone,2026-06-07,Unresolved
+CALL00092,INC00881,Police,14,South Zone,2025-05-21,Referred
+CALL00093,INC00464,Police,10,North Zone,2026-04-08,Resolved
+CALL00094,INC00769,Medical,5,North Zone,2025-09-29,Unresolved
+CALL00095,INC00754,Medical,12,East Side,2025-02-28,Resolved
+CALL00096,INC00024,Medical,5,Downtown,2026-06-05,Resolved
+CALL00097,INC01121,Police,7,Riverside,2025-04-22,Resolved
+CALL00098,INC00961,Police,13,South Zone,2026-03-19,Unresolved
+CALL00099,INC01047,Medical,7,Riverside,2026-01-20,Resolved
+CALL00100,INC00743,Medical,9,Downtown,2025-01-09,Resolved
+CALL00101,INC00716,Police,7,Downtown,2025-01-11,Referred
+CALL00102,INC00949,Medical,9,South Zone,2026-03-31,Resolved
+CALL00103,INC01109,Police,13,West End,2025-07-18,Referred
+CALL00104,INC01187,Police,9,Midtown,2026-01-29,Resolved
+CALL00105,INC01103,Medical,8,East Side,2025-09-09,Resolved
+CALL00106,INC00335,Medical,11,South Zone,2025-04-14,Resolved
+CALL00107,INC00398,Police,18,Industrial Belt,2025-03-24,Resolved
+CALL00108,INC01052,Police,10,North Zone,2025-06-24,Unresolved
+CALL00109,INC00184,Medical,10,West End,2026-02-23,Resolved
+CALL00110,INC00309,Medical,5,Midtown,2025-10-20,Resolved
+CALL00111,INC01077,Police,8,Midtown,2026-06-27,Resolved
+CALL00112,INC00610,Police,11,Midtown,2025-03-25,Resolved
+CALL00113,INC00081,Medical,7,Midtown,2026-04-22,Resolved
+CALL00114,INC00434,Medical,13,South Zone,2026-06-18,Resolved
+CALL00115,INC00503,Medical,10,North Zone,2025-11-24,Unresolved
+CALL00116,INC00094,Police,16,West End,2026-03-15,Resolved
+CALL00117,INC00280,Police,5,Midtown,2026-01-29,Resolved
+CALL00118,INC00579,Medical,7,Downtown,2025-11-07,Unresolved
+CALL00119,INC00613,Police,10,South Zone,2026-03-16,Resolved
+CALL00120,INC00691,Police,6,Downtown,2025-12-06,Resolved
+CALL00121,INC00440,Medical,7,North Zone,2026-02-04,Unresolved
+CALL00122,INC00527,Fire,13,Downtown,2026-03-21,Resolved
+CALL00123,INC00332,Police,14,East Side,2026-05-06,Resolved
+CALL00124,INC00570,Fire,19,South Zone,2026-03-22,Resolved
+CALL00125,INC00653,Medical,8,South Zone,2025-10-26,Unresolved
+CALL00126,INC00003,Police,8,Downtown,2025-01-28,Unresolved
+CALL00127,INC00245,Medical,5,Midtown,2026-01-21,Resolved
+CALL00128,INC00814,Police,14,South Zone,2025-04-03,Resolved
+CALL00129,INC00304,Police,9,North Zone,2025-04-10,Resolved
+CALL00130,INC01098,Police,13,East Side,2026-01-21,Resolved
+CALL00131,INC00334,Police,12,West End,2026-06-29,Unresolved
+CALL00132,INC00704,Police,7,Downtown,2026-05-15,Resolved
+CALL00133,INC00937,Medical,11,North Zone,2025-06-29,Resolved
+CALL00134,INC00241,Medical,14,South Zone,2025-05-12,Unresolved
+CALL00135,INC00257,Medical,9,North Zone,2025-05-23,Resolved
+CALL00136,INC01199,Medical,10,Riverside,2025-10-16,Resolved
+CALL00137,INC00780,Police,5,Riverside,2026-02-15,Resolved
+CALL00138,INC00170,Medical,6,Midtown,2025-08-24,Unresolved
+CALL00139,INC00880,Medical,7,Midtown,2025-01-31,Resolved
+CALL00140,INC00306,Police,7,Riverside,2025-06-13,Resolved
+CALL00141,INC00489,Fire,17,North Zone,2026-02-13,Unresolved
+CALL00142,INC00576,Medical,11,West End,2026-04-30,Resolved
+CALL00143,INC00632,Medical,3,Midtown,2025-10-26,Resolved
+CALL00144,INC01015,Medical,7,South Zone,2025-03-14,Resolved
+CALL00145,INC00290,Medical,10,South Zone,2026-05-06,Referred
+CALL00146,INC00557,Medical,13,Industrial Belt,2025-02-02,Referred
+CALL00147,INC00204,Medical,11,West End,2025-12-05,Resolved
+CALL00148,INC01186,Police,9,Midtown,2025-02-06,Resolved
+CALL00149,INC00694,Medical,9,Riverside,2025-03-06,Resolved
+CALL00150,INC00299,Medical,12,South Zone,2026-05-26,Resolved
+CALL00151,INC00103,Police,10,West End,2025-02-12,Resolved
+CALL00152,INC00291,Police,7,Midtown,2025-11-22,Referred
+CALL00153,INC00298,Police,8,Midtown,2025-09-30,Unresolved
+CALL00154,INC00659,Fire,20,East Side,2025-07-01,Resolved
+CALL00155,INC00707,Medical,8,West End,2026-03-16,Resolved
+CALL00156,INC00230,Police,11,South Zone,2025-10-10,Resolved
+CALL00157,INC00944,Medical,8,Downtown,2025-11-16,Resolved
+CALL00158,INC00639,Medical,9,West End,2025-05-15,Resolved
+CALL00159,INC00373,Police,8,Downtown,2026-01-26,Resolved
+CALL00160,INC00734,Medical,3,Midtown,2025-07-07,Unresolved
+CALL00161,INC00045,Police,8,Downtown,2025-03-11,Resolved
+CALL00162,INC00538,Police,9,West End,2025-07-12,Resolved
+CALL00163,INC01164,Medical,11,West End,2026-03-15,Resolved
+CALL00164,INC00077,Police,10,North Zone,2025-01-26,Unresolved
+CALL00165,INC00669,Police,7,Riverside,2025-10-22,Resolved
+CALL00166,INC00916,Medical,7,Downtown,2025-07-01,Resolved
+CALL00167,INC00011,Police,15,South Zone,2025-08-03,Referred
+CALL00168,INC01130,Police,12,North Zone,2025-11-19,Resolved
+CALL00169,INC00865,Police,9,Midtown,2025-04-02,Unresolved
+CALL00170,INC00187,Fire,19,Industrial Belt,2026-04-12,Referred
+CALL00171,INC00771,Fire,16,Downtown,2026-05-20,Unresolved
+CALL00172,INC00907,Medical,11,Industrial Belt,2025-06-13,Resolved
+CALL00173,INC00444,Police,13,West End,2026-04-14,Resolved
+CALL00174,INC00756,Medical,8,West End,2025-08-26,Resolved
+CALL00175,INC00861,Police,13,North Zone,2025-05-16,Resolved
+CALL00176,INC00876,Medical,11,Riverside,2026-05-12,Resolved
+CALL00177,INC00292,Police,11,Riverside,2025-07-06,Unresolved
+CALL00178,INC00357,Police,15,East Side,2025-03-02,Resolved
+CALL00179,INC00037,Police,8,Midtown,2025-07-16,Resolved
+CALL00180,INC00740,Medical,10,East Side,2025-12-25,Resolved
+CALL00181,INC00009,Police,10,Riverside,2025-08-22,Resolved
+CALL00182,INC00126,Fire,14,Riverside,2025-08-01,Resolved
+CALL00183,INC00054,Police,15,Riverside,2025-09-28,Unresolved
+CALL00184,INC01179,Police,6,Midtown,2025-05-24,Resolved
+CALL00185,INC00580,Medical,9,Midtown,2025-08-22,Resolved
+CALL00186,INC00812,Medical,10,North Zone,2025-07-12,Resolved
+CALL00187,INC00668,Police,14,East Side,2025-05-29,Unresolved
+CALL00188,INC00479,Medical,12,West End,2025-06-18,Unresolved
+CALL00189,INC01079,Police,13,South Zone,2025-02-18,Unresolved
+CALL00190,INC00090,Police,13,Industrial Belt,2026-02-04,Resolved
+CALL00191,INC00501,Medical,8,Downtown,2025-09-09,Unresolved
+CALL00192,INC00317,Police,9,Riverside,2025-12-11,Referred
+CALL00193,INC00763,Medical,13,Industrial Belt,2025-09-07,Unresolved
+CALL00194,INC00589,Police,10,Midtown,2025-04-03,Resolved
+CALL00195,INC00813,Police,13,Industrial Belt,2025-04-15,Resolved
+CALL00196,INC00326,Medical,10,Downtown,2025-12-17,Referred
+CALL00197,INC00729,Police,10,West End,2025-09-07,Unresolved
+CALL00198,INC00330,Medical,10,West End,2026-02-10,Unresolved
+CALL00199,INC00601,Medical,9,Riverside,2025-07-15,Unresolved
+CALL00200,INC00960,Police,13,South Zone,2025-09-07,Resolved
+CALL00201,INC01198,Police,8,Midtown,2026-05-05,Resolved
+CALL00202,INC01081,Medical,11,Industrial Belt,2025-06-07,Resolved
+CALL00203,INC01144,Police,8,Downtown,2026-06-17,Resolved
+CALL00204,INC00322,Medical,12,West End,2025-07-16,Unresolved
+CALL00205,INC01039,Fire,20,Industrial Belt,2026-01-06,Resolved
+CALL00206,INC01051,Police,7,Downtown,2026-03-06,Resolved
+CALL00207,INC00296,Medical,9,East Side,2025-06-22,Resolved
+CALL00208,INC00168,Police,12,South Zone,2025-10-30,Resolved
+CALL00209,INC01000,Police,7,West End,2025-12-13,Resolved
+CALL00210,INC00705,Police,8,West End,2025-03-13,Resolved
+CALL00211,INC00258,Police,8,Downtown,2025-09-21,Unresolved
+CALL00212,INC00185,Police,8,North Zone,2025-08-30,Unresolved
+CALL00213,INC00193,Police,6,Downtown,2025-04-28,Referred
+CALL00214,INC00106,Fire,12,Riverside,2025-10-05,Referred
+CALL00215,INC00555,Police,7,Midtown,2025-11-23,Referred
+CALL00216,INC00588,Fire,21,East Side,2026-05-02,Resolved
+CALL00217,INC00718,Medical,9,Downtown,2025-05-30,Resolved
+CALL00218,INC00027,Medical,13,North Zone,2025-03-22,Resolved
+CALL00219,INC00388,Police,14,Riverside,2026-05-16,Resolved
+CALL00220,INC00904,Police,10,Downtown,2025-07-26,Resolved
+CALL00221,INC00439,Medical,9,Downtown,2026-02-11,Unresolved
+CALL00222,INC00061,Police,11,North Zone,2025-07-01,Referred
+CALL00223,INC00145,Police,10,Downtown,2025-08-19,Referred
+CALL00224,INC00850,Medical,14,South Zone,2025-10-19,Resolved
+CALL00225,INC00153,Medical,9,Riverside,2026-01-26,Unresolved
+CALL00226,INC00518,Police,13,North Zone,2025-09-29,Referred
+CALL00227,INC00006,Police,12,Industrial Belt,2025-04-05,Unresolved
+CALL00228,INC00166,Police,13,Industrial Belt,2026-03-11,Resolved
+CALL00229,INC00863,Police,9,Midtown,2025-05-20,Resolved
+CALL00230,INC00478,Police,11,North Zone,2025-05-18,Resolved
+CALL00231,INC00358,Police,11,South Zone,2025-09-19,Unresolved
+CALL00232,INC00942,Medical,15,South Zone,2025-04-29,Resolved
+CALL00233,INC01095,Medical,7,Midtown,2026-03-02,Resolved
+CALL00234,INC00331,Police,7,Midtown,2025-10-22,Resolved
+CALL00235,INC00706,Medical,11,East Side,2025-11-10,Resolved
+CALL00236,INC00797,Police,14,Industrial Belt,2025-02-25,Resolved
+CALL00237,INC00194,Medical,7,Midtown,2025-04-22,Resolved
+CALL00238,INC00882,Medical,4,Riverside,2025-08-21,Resolved
+CALL00239,INC00285,Police,11,Downtown,2026-04-01,Unresolved
+CALL00240,INC00415,Police,11,Downtown,2025-10-02,Unresolved
+CALL00241,INC00310,Medical,13,South Zone,2026-01-10,Resolved
+CALL00242,INC01133,Police,9,Midtown,2026-02-22,Resolved
+CALL00243,INC00468,Police,15,East Side,2025-10-18,Resolved
+CALL00244,INC00834,Fire,11,Downtown,2026-02-01,Resolved
+CALL00245,INC00775,Police,10,Midtown,2025-02-03,Unresolved
+CALL00246,INC00963,Medical,13,Industrial Belt,2026-05-14,Resolved
+CALL00247,INC00565,Medical,8,North Zone,2025-03-05,Resolved
+CALL00248,INC00477,Police,13,North Zone,2025-04-15,Resolved
+CALL00249,INC00675,Medical,10,Riverside,2025-07-21,Resolved
+CALL00250,INC00179,Police,15,Industrial Belt,2025-08-28,Unresolved
+CALL00251,INC00157,Medical,10,North Zone,2026-02-12,Resolved
+CALL00252,INC00249,Medical,7,North Zone,2026-03-28,Resolved
+CALL00253,INC00875,Medical,10,Downtown,2026-02-01,Resolved
+CALL00254,INC00821,Police,9,West End,2026-05-08,Resolved
+CALL00255,INC00051,Medical,5,Downtown,2025-11-06,Resolved
+CALL00256,INC00919,Police,10,Riverside,2026-06-25,Resolved
+CALL00257,INC00851,Police,17,Industrial Belt,2025-11-05,Resolved
+CALL00258,INC00093,Fire,15,Midtown,2025-01-29,Unresolved
+CALL00259,INC00511,Police,11,North Zone,2025-03-04,Resolved
+CALL00260,INC00324,Medical,9,Midtown,2025-03-06,Resolved
+CALL00261,INC00015,Medical,3,Downtown,2025-11-20,Unresolved
+CALL00262,INC00717,Medical,5,Midtown,2025-06-20,Unresolved
+CALL00263,INC00174,Fire,15,West End,2026-06-28,Resolved
+CALL00264,INC01038,Police,11,Midtown,2025-01-06,Resolved
+CALL00265,INC00452,Police,10,Downtown,2025-08-14,Referred
+CALL00266,INC00941,Medical,12,Industrial Belt,2025-05-16,Resolved
+CALL00267,INC00396,Police,9,Downtown,2025-07-17,Resolved
+CALL00268,INC00276,Medical,13,South Zone,2025-12-26,Referred
+CALL00269,INC00312,Police,12,South Zone,2025-10-14,Referred
+CALL00270,INC01089,Medical,7,South Zone,2026-04-02,Resolved
+CALL00271,INC00823,Police,14,South Zone,2025-10-11,Resolved
+CALL00272,INC00282,Police,14,East Side,2025-10-13,Resolved
+CALL00273,INC01029,Fire,15,Midtown,2026-02-16,Resolved
+CALL00274,INC00064,Police,8,Midtown,2025-11-09,Resolved
+CALL00275,INC00487,Police,13,Industrial Belt,2026-03-07,Resolved
+CALL00276,INC00801,Fire,13,Midtown,2026-04-02,Resolved
+CALL00277,INC00750,Medical,7,Downtown,2025-12-13,Resolved
+CALL00278,INC00429,Medical,10,South Zone,2025-02-16,Resolved
+CALL00279,INC00062,Police,13,Riverside,2026-02-26,Unresolved
+CALL00280,INC00841,Medical,5,Downtown,2026-06-26,Resolved
+CALL00281,INC00634,Police,9,Downtown,2026-03-26,Resolved
+CALL00282,INC00255,Police,10,South Zone,2026-01-31,Resolved
+CALL00283,INC00127,Police,3,Downtown,2025-03-18,Resolved
+CALL00284,INC00695,Police,9,Riverside,2026-05-30,Resolved
+CALL00285,INC00528,Police,12,South Zone,2025-12-29,Unresolved
+CALL00286,INC00710,Police,15,East Side,2025-03-26,Unresolved
+CALL00287,INC00125,Police,8,Midtown,2026-03-16,Unresolved
+CALL00288,INC00002,Medical,4,Downtown,2025-04-01,Unresolved
+CALL00289,INC00264,Medical,5,Midtown,2025-01-22,Resolved
+CALL00290,INC00571,Medical,12,North Zone,2025-03-10,Resolved
+CALL00291,INC00586,Medical,5,Midtown,2025-10-09,Resolved
+CALL00292,INC01046,Police,12,Midtown,2025-04-24,Resolved
+CALL00293,INC00774,Police,11,Midtown,2025-08-16,Referred
+CALL00294,INC00346,Police,9,Riverside,2025-05-25,Unresolved
+CALL00295,INC00568,Medical,5,Downtown,2025-02-05,Unresolved
+CALL00296,INC00328,Medical,11,North Zone,2025-08-19,Resolved
+CALL00297,INC00539,Police,8,Downtown,2025-02-27,Resolved
+CALL00298,INC00830,Police,9,South Zone,2026-05-17,Resolved
+CALL00299,INC00854,Police,10,Midtown,2026-02-14,Resolved
+CALL00300,INC00392,Police,9,Midtown,2025-06-04,Referred
+CALL00301,INC00480,Police,13,West End,2026-02-26,Unresolved
+CALL00302,INC00898,Medical,12,East Side,2025-02-13,Resolved
+CALL00303,INC00752,Police,7,Midtown,2026-03-22,Referred
+CALL00304,INC00121,Police,16,East Side,2025-07-08,Unresolved
+CALL00305,INC00982,Medical,10,Downtown,2025-04-01,Unresolved
+CALL00306,INC00339,Fire,13,Midtown,2025-02-08,Resolved
+CALL00307,INC01058,Police,11,West End,2026-02-21,Resolved
+CALL00308,INC00433,Police,10,East Side,2025-03-29,Resolved
+CALL00309,INC00206,Police,9,West End,2026-06-04,Resolved
+CALL00310,INC00874,Police,10,Downtown,2025-10-05,Resolved
+CALL00311,INC00512,Medical,6,Midtown,2026-06-17,Resolved
+CALL00312,INC01080,Medical,9,Industrial Belt,2025-06-14,Resolved
+CALL00313,INC00838,Police,17,Riverside,2026-01-11,Resolved
+CALL00314,INC00110,Medical,6,North Zone,2025-12-15,Resolved
+CALL00315,INC01002,Police,13,Downtown,2025-08-13,Unresolved
+CALL00316,INC01034,Police,13,East Side,2025-07-03,Resolved
+CALL00317,INC00215,Police,13,East Side,2025-04-25,Resolved
+CALL00318,INC00424,Medical,8,North Zone,2026-02-23,Resolved
+CALL00319,INC00411,Police,13,North Zone,2025-07-11,Resolved
+CALL00320,INC00603,Police,8,North Zone,2025-07-05,Resolved
+CALL00321,INC00879,Police,8,South Zone,2026-05-29,Resolved
+CALL00322,INC00084,Medical,11,Downtown,2026-04-07,Unresolved
+CALL00323,INC00782,Medical,5,Midtown,2026-01-26,Resolved
+CALL00324,INC00147,Medical,11,North Zone,2026-04-29,Resolved
+CALL00325,INC00035,Police,6,Downtown,2026-03-18,Unresolved
+CALL00326,INC00462,Medical,14,Industrial Belt,2025-05-10,Resolved
+CALL00327,INC00100,Police,15,North Zone,2025-04-29,Referred
+CALL00328,INC00585,Police,7,Midtown,2025-03-01,Resolved
+CALL00329,INC00667,Medical,8,Industrial Belt,2025-10-21,Resolved
+CALL00330,INC00046,Medical,16,Industrial Belt,2025-02-10,Resolved
+CALL00331,INC00091,Medical,10,Riverside,2025-08-15,Resolved
+CALL00332,INC00219,Medical,6,Midtown,2025-03-15,Resolved
+CALL00333,INC00251,Police,8,Downtown,2026-05-08,Resolved
+CALL00334,INC00551,Police,8,North Zone,2025-09-20,Resolved
+CALL00335,INC00225,Medical,12,West End,2025-07-19,Resolved
+CALL00336,INC00115,Police,10,North Zone,2025-07-17,Unresolved
+CALL00337,INC00470,Police,5,Midtown,2025-06-11,Resolved
+CALL00338,INC00207,Police,11,North Zone,2026-01-12,Unresolved
+CALL00339,INC00333,Medical,7,North Zone,2025-10-07,Referred
+CALL00340,INC00252,Medical,5,Downtown,2025-05-09,Resolved
+CALL00341,INC00987,Police,7,Downtown,2025-10-27,Referred
+CALL00342,INC01105,Medical,7,Midtown,2026-05-03,Resolved
+CALL00343,INC00685,Medical,7,South Zone,2025-04-27,Resolved
+CALL00344,INC00640,Police,15,South Zone,2025-09-26,Resolved
+CALL00345,INC00819,Police,16,Industrial Belt,2025-04-07,Unresolved
+CALL00346,INC00918,Medical,6,Midtown,2025-03-09,Referred
+CALL00347,INC00430,Medical,8,South Zone,2026-03-17,Resolved
+CALL00348,INC00545,Fire,12,Downtown,2026-01-01,Resolved
+CALL00349,INC01070,Medical,13,East Side,2025-10-27,Resolved
+CALL00350,INC00658,Medical,10,Riverside,2026-03-21,Resolved
+CALL00351,INC00836,Police,16,East Side,2025-05-13,Unresolved
+CALL00352,INC00004,Police,9,Riverside,2026-04-05,Unresolved
+CALL00353,INC01148,Police,2,Downtown,2025-11-07,Resolved
+CALL00354,INC00191,Medical,12,West End,2025-04-23,Unresolved
+CALL00355,INC00977,Fire,14,Riverside,2025-07-04,Resolved
+CALL00356,INC00343,Police,10,Midtown,2026-04-16,Resolved
+CALL00357,INC00735,Fire,18,Riverside,2025-03-12,Resolved
+CALL00358,INC00001,Police,16,West End,2025-10-10,Referred
+CALL00359,INC01110,Police,9,West End,2025-11-27,Resolved
+CALL00360,INC00567,Police,9,Midtown,2026-05-02,Resolved
+CALL00361,INC00201,Medical,13,South Zone,2026-02-13,Resolved
+CALL00362,INC00475,Police,11,East Side,2025-08-20,Referred
+CALL00363,INC01027,Medical,6,Downtown,2025-03-07,Resolved
+CALL00364,INC00389,Police,8,Riverside,2025-05-25,Unresolved
+CALL00365,INC00508,Fire,18,South Zone,2025-07-20,Unresolved
+CALL00366,INC00272,Police,12,South Zone,2026-03-27,Resolved
+CALL00367,INC00212,Police,7,Downtown,2025-11-30,Resolved
+CALL00368,INC00925,Medical,7,North Zone,2026-03-01,Referred
+CALL00369,INC00347,Police,10,Downtown,2026-04-04,Unresolved
+CALL00370,INC00271,Medical,13,South Zone,2025-12-06,Resolved
+CALL00371,INC01153,Police,12,Downtown,2025-01-28,Resolved
+CALL00372,INC00139,Medical,9,South Zone,2025-10-23,Referred
+CALL00373,INC00724,Medical,12,South Zone,2026-06-14,Resolved
+CALL00374,INC00807,Medical,10,West End,2026-01-18,Unresolved
+CALL00375,INC00760,Police,7,Midtown,2025-07-19,Resolved
+CALL00376,INC00150,Police,12,North Zone,2026-05-17,Unresolved
+CALL00377,INC00448,Medical,10,East Side,2025-06-27,Resolved
+CALL00378,INC00495,Police,9,Riverside,2025-12-23,Referred
+CALL00379,INC00815,Police,9,South Zone,2026-05-26,Resolved
+CALL00380,INC00620,Medical,6,Downtown,2026-06-01,Resolved
+CALL00381,INC00934,Fire,13,Downtown,2025-06-20,Resolved
+CALL00382,INC00786,Medical,10,Downtown,2026-05-03,Resolved
+CALL00383,INC00041,Police,8,Downtown,2026-04-12,Resolved
+CALL00384,INC00034,Fire,10,Downtown,2026-04-30,Resolved
+CALL00385,INC00180,Police,18,Industrial Belt,2025-08-15,Resolved
+CALL00386,INC00766,Police,11,South Zone,2025-01-10,Unresolved
+CALL00387,INC00810,Police,6,Riverside,2026-06-29,Resolved
+CALL00388,INC00218,Police,13,East Side,2025-05-13,Unresolved
+CALL00389,INC00506,Police,8,Midtown,2025-03-30,Resolved
+CALL00390,INC00997,Police,19,Industrial Belt,2025-11-20,Referred
+CALL00391,INC00792,Police,12,West End,2025-03-15,Resolved
+CALL00392,INC01138,Police,8,Midtown,2025-08-28,Resolved
+CALL00393,INC00643,Medical,8,South Zone,2026-01-31,Resolved
+CALL00394,INC00450,Police,15,Industrial Belt,2025-07-19,Unresolved
+CALL00395,INC00920,Police,14,West End,2026-06-26,Resolved
+CALL00396,INC00216,Police,13,South Zone,2025-02-27,Resolved
+CALL00397,INC00660,Police,7,Downtown,2025-11-27,Resolved
+CALL00398,INC00474,Police,11,Riverside,2025-04-04,Unresolved
+CALL00399,INC00592,Medical,12,Industrial Belt,2026-05-01,Resolved
+CALL00400,INC00438,Police,13,South Zone,2026-04-20,Resolved
+CALL00401,INC00684,Medical,6,Midtown,2025-09-07,Resolved
+CALL00402,INC00824,Fire,15,North Zone,2026-05-02,Resolved
+CALL00403,INC00646,Medical,8,North Zone,2026-01-23,Referred
+CALL00404,INC01061,Police,10,Midtown,2026-01-15,Referred
+CALL00405,INC00372,Fire,12,Downtown,2025-06-30,Referred
+CALL00406,INC00265,Police,11,South Zone,2025-01-17,Resolved
+CALL00407,INC00189,Medical,7,North Zone,2025-08-01,Resolved
+CALL00408,INC00842,Fire,17,North Zone,2026-06-16,Resolved
+CALL00409,INC00133,Police,11,North Zone,2025-10-07,Unresolved
+CALL00410,INC00817,Police,7,Downtown,2025-07-16,Unresolved
+CALL00411,INC01193,Police,10,South Zone,2025-04-13,Resolved
+CALL00412,INC00404,Medical,13,West End,2026-02-03,Referred
+CALL00413,INC00722,Medical,8,Industrial Belt,2025-10-08,Unresolved
+CALL00414,INC00893,Police,12,North Zone,2025-01-16,Referred
+CALL00415,INC00909,Police,12,Riverside,2025-11-14,Unresolved
+CALL00416,INC00577,Medical,1,Downtown,2026-02-17,Resolved
+CALL00417,INC00025,Medical,10,Riverside,2026-06-28,Referred
+CALL00418,INC00325,Fire,16,West End,2026-05-05,Resolved
+CALL00419,INC01152,Fire,19,South Zone,2025-11-25,Unresolved
+CALL00420,INC00721,Medical,6,Midtown,2025-02-10,Referred
+CALL00421,INC00247,Medical,12,South Zone,2026-04-01,Resolved
+CALL00422,INC00059,Fire,19,South Zone,2025-02-11,Resolved
+CALL00423,INC00825,Police,9,Downtown,2025-04-04,Resolved
+CALL00424,INC00102,Police,8,Riverside,2025-09-06,Unresolved
+CALL00425,INC00412,Police,17,East Side,2025-04-03,Resolved
+CALL00426,INC00985,Police,12,South Zone,2025-10-30,Resolved
+CALL00427,INC00818,Police,13,Midtown,2025-09-12,Resolved
+CALL00428,INC00269,Medical,11,Midtown,2025-11-21,Unresolved
+CALL00429,INC00158,Medical,3,Midtown,2026-01-25,Resolved
+CALL00430,INC00558,Police,11,South Zone,2025-12-06,Resolved
+CALL00431,INC00496,Medical,5,Downtown,2025-10-03,Resolved
+CALL00432,INC00644,Police,11,West End,2025-06-10,Resolved
+CALL00433,INC00972,Police,10,Riverside,2026-03-22,Resolved
+CALL00434,INC01115,Medical,9,Riverside,2026-03-04,Referred
+CALL00435,INC00016,Police,11,Midtown,2025-09-29,Resolved
+CALL00436,INC00375,Medical,12,North Zone,2025-05-28,Resolved
+CALL00437,INC00604,Medical,10,Riverside,2025-07-08,Unresolved
+CALL00438,INC01007,Police,10,North Zone,2025-11-29,Resolved
+CALL00439,INC00973,Police,11,East Side,2026-01-29,Unresolved
+CALL00440,INC00616,Police,8,Midtown,2025-04-16,Resolved
+CALL00441,INC00524,Medical,11,South Zone,2025-03-29,Resolved
+CALL00442,INC00275,Police,12,South Zone,2025-10-30,Resolved
+CALL00443,INC00951,Medical,4,Downtown,2026-04-02,Resolved
+CALL00444,INC00849,Medical,11,North Zone,2025-09-18,Resolved
+CALL00445,INC00596,Fire,12,Downtown,2026-01-19,Resolved
+CALL00446,INC00451,Police,12,East Side,2026-05-19,Resolved
+CALL00447,INC00107,Medical,7,Midtown,2025-11-27,Resolved
+CALL00448,INC00176,Police,11,South Zone,2025-03-19,Resolved
+CALL00449,INC00981,Police,8,Downtown,2025-03-23,Referred
+CALL00450,INC00871,Police,7,Riverside,2026-06-20,Unresolved
+CALL00451,INC00679,Medical,12,Industrial Belt,2025-11-05,Resolved
+CALL00452,INC00484,Medical,9,Midtown,2025-07-31,Resolved
+CALL00453,INC00713,Medical,10,West End,2025-08-07,Resolved
+CALL00454,INC00597,Police,10,Downtown,2025-10-11,Unresolved
+CALL00455,INC00417,Medical,10,Industrial Belt,2026-05-23,Resolved
+CALL00456,INC00040,Police,10,East Side,2026-02-16,Resolved
+CALL00457,INC00363,Police,11,South Zone,2026-02-07,Resolved
+CALL00458,INC01082,Medical,11,Industrial Belt,2026-03-28,Resolved
+CALL00459,INC00910,Medical,6,Downtown,2025-07-27,Resolved
+CALL00460,INC00259,Medical,8,Riverside,2025-04-24,Resolved
+CALL00461,INC00365,Medical,8,West End,2025-08-24,Resolved
+CALL00462,INC00504,Medical,4,Downtown,2025-02-23,Unresolved
+CALL00463,INC01104,Fire,19,East Side,2026-01-07,Resolved
+CALL00464,INC01175,Medical,11,South Zone,2025-02-07,Unresolved
+CALL00465,INC00955,Police,10,Midtown,2026-01-08,Resolved
+CALL00466,INC00486,Medical,12,East Side,2026-06-25,Resolved
+CALL00467,INC00454,Police,9,Downtown,2026-01-11,Resolved
+CALL00468,INC00316,Police,13,East Side,2025-11-24,Resolved
+CALL00469,INC00612,Medical,8,Midtown,2025-06-12,Resolved
+CALL00470,INC00210,Medical,7,Downtown,2025-03-13,Resolved
+CALL00471,INC00709,Medical,8,Riverside,2026-04-19,Resolved
+CALL00472,INC00762,Police,10,South Zone,2026-06-10,Resolved
+CALL00473,INC00765,Medical,10,South Zone,2025-08-14,Unresolved
+CALL00474,INC00816,Police,9,Downtown,2025-05-30,Resolved
+CALL00475,INC00622,Police,9,Downtown,2025-01-21,Resolved
+CALL00476,INC00697,Police,6,Downtown,2025-08-14,Referred
+CALL00477,INC00655,Police,11,West End,2026-02-07,Unresolved
+CALL00478,INC00072,Medical,5,Riverside,2025-07-16,Resolved
+CALL00479,INC00085,Medical,9,North Zone,2026-05-12,Resolved
+CALL00480,INC01053,Police,7,Midtown,2025-08-10,Resolved
+CALL00481,INC00297,Medical,13,West End,2025-12-12,Resolved
+CALL00482,INC01156,Police,11,North Zone,2025-01-21,Resolved
+CALL00483,INC01189,Police,10,Midtown,2025-09-20,Unresolved
+CALL00484,INC00867,Medical,15,South Zone,2026-03-29,Resolved
+CALL00485,INC00600,Medical,6,Riverside,2025-10-30,Unresolved
+CALL00486,INC00268,Police,9,Midtown,2026-04-14,Resolved
+CALL00487,INC00267,Medical,7,South Zone,2026-04-21,Resolved
+CALL00488,INC00307,Police,13,South Zone,2026-02-08,Referred
+CALL00489,INC00197,Police,12,Midtown,2025-03-24,Referred
+CALL00490,INC00403,Police,9,North Zone,2026-02-12,Unresolved
+CALL00491,INC00427,Medical,10,Industrial Belt,2026-03-05,Unresolved
+CALL00492,INC00549,Police,9,Riverside,2025-11-24,Resolved
+CALL00493,INC00379,Medical,12,Downtown,2025-08-11,Unresolved
+CALL00494,INC00089,Medical,12,South Zone,2025-01-22,Resolved
+CALL00495,INC00279,Medical,5,Downtown,2026-03-25,Unresolved
+CALL00496,INC00746,Police,15,South Zone,2026-02-11,Resolved
+CALL00497,INC00167,Fire,13,North Zone,2026-05-11,Unresolved
+CALL00498,INC01072,Police,17,South Zone,2025-03-20,Resolved
+CALL00499,INC00932,Medical,10,Riverside,2025-01-21,Resolved
+CALL00500,INC01064,Medical,11,Downtown,2025-02-26,Resolved
+CALL00501,INC00890,Medical,5,West End,2025-08-26,Resolved
+CALL00502,INC00739,Police,12,South Zone,2026-06-28,Resolved
+CALL00503,INC01090,Police,11,West End,2026-06-25,Resolved
+CALL00504,INC00387,Medical,7,North Zone,2025-09-09,Resolved
+CALL00505,INC00608,Police,6,Midtown,2025-11-02,Resolved
+CALL00506,INC00248,Police,10,Midtown,2025-09-02,Resolved
+CALL00507,INC00409,Police,11,Riverside,2025-06-07,Resolved
+CALL00508,INC00532,Police,11,Midtown,2026-05-13,Resolved
+CALL00509,INC01028,Medical,8,West End,2025-03-06,Resolved
+CALL00510,INC00369,Medical,10,South Zone,2025-02-27,Resolved
+CALL00511,INC00026,Police,10,East Side,2026-01-07,Resolved
+CALL00512,INC00884,Medical,10,Downtown,2025-07-27,Resolved
+CALL00513,INC01123,Fire,13,Midtown,2025-07-30,Resolved
+CALL00514,INC01165,Police,12,West End,2025-11-04,Resolved
+CALL00515,INC00877,Police,15,East Side,2025-01-24,Resolved
+CALL00516,INC00748,Police,14,North Zone,2026-02-12,Unresolved
+CALL00517,INC00376,Fire,14,West End,2026-06-27,Resolved
+CALL00518,INC00214,Police,12,West End,2026-03-29,Resolved
+CALL00519,INC00068,Police,11,West End,2025-11-18,Resolved
+CALL00520,INC00383,Medical,15,South Zone,2026-01-03,Resolved
+CALL00521,INC00671,Medical,9,East Side,2025-08-18,Resolved
+CALL00522,INC00852,Medical,10,Downtown,2025-10-10,Unresolved
+CALL00523,INC00843,Police,14,East Side,2026-06-23,Resolved
+CALL00524,INC00032,Medical,8,Downtown,2025-03-02,Resolved
+CALL00525,INC00243,Medical,10,South Zone,2025-07-16,Resolved
+CALL00526,INC00294,Fire,16,Downtown,2025-08-19,Resolved
+CALL00527,INC00344,Police,9,Downtown,2025-10-30,Resolved
+CALL00528,INC00086,Police,5,Downtown,2025-10-06,Referred
+CALL00529,INC01010,Police,11,Downtown,2025-05-28,Resolved
+CALL00530,INC00144,Medical,9,Downtown,2025-09-03,Resolved
+CALL00531,INC00098,Medical,10,West End,2025-09-11,Unresolved
+CALL00532,INC00928,Police,6,Downtown,2026-02-11,Referred
+CALL00533,INC00787,Police,10,South Zone,2025-09-21,Resolved
+CALL00534,INC00699,Medical,3,Downtown,2025-05-25,Unresolved
+CALL00535,INC00022,Police,13,South Zone,2025-06-11,Resolved
+CALL00536,INC00514,Medical,4,Downtown,2026-03-22,Resolved
+CALL00537,INC01113,Police,5,Midtown,2025-08-13,Unresolved
+CALL00538,INC01176,Medical,10,Downtown,2025-10-13,Resolved
+CALL00539,INC00995,Police,15,East Side,2026-05-03,Resolved
+CALL00540,INC00529,Police,12,East Side,2025-09-09,Resolved
+CALL00541,INC00177,Fire,14,Riverside,2026-01-11,Resolved
+CALL00542,INC00943,Medical,3,Riverside,2025-04-01,Unresolved
+CALL00543,INC00862,Medical,10,Riverside,2025-09-26,Resolved
+CALL00544,INC00028,Medical,5,Downtown,2025-05-09,Resolved
+CALL00545,INC01118,Medical,10,North Zone,2025-05-02,Resolved
+CALL00546,INC00289,Police,5,West End,2025-05-13,Resolved
+CALL00547,INC00327,Medical,9,Midtown,2025-09-29,Resolved
+CALL00548,INC01067,Police,7,Downtown,2025-08-04,Unresolved
+CALL00549,INC00178,Police,10,East Side,2025-09-26,Resolved
+CALL00550,INC01087,Police,12,East Side,2025-05-31,Resolved
+CALL00551,INC00896,Police,7,Midtown,2025-02-12,Referred
+CALL00552,INC00445,Police,12,Riverside,2025-03-28,Referred
+CALL00553,INC00384,Police,7,Midtown,2026-04-26,Resolved
+CALL00554,INC00371,Fire,16,Midtown,2026-06-19,Referred
+CALL00555,INC00305,Police,9,Midtown,2025-06-13,Referred
+CALL00556,INC00131,Medical,11,West End,2025-05-26,Resolved
+CALL00557,INC00082,Police,8,Midtown,2026-04-21,Resolved
+CALL00558,INC01001,Police,11,Downtown,2025-03-11,Resolved
+CALL00559,INC00641,Medical,4,Midtown,2025-08-19,Resolved
+CALL00560,INC00165,Police,13,East Side,2025-06-11,Resolved
+CALL00561,INC00847,Fire,15,West End,2025-11-19,Resolved
+CALL00562,INC00142,Police,11,Downtown,2026-05-26,Resolved
+CALL00563,INC00492,Medical,13,South Zone,2025-03-10,Resolved
+CALL00564,INC00606,Police,11,West End,2025-05-01,Resolved
+CALL00565,INC00199,Medical,8,East Side,2025-04-13,Resolved
+CALL00566,INC00472,Police,15,Industrial Belt,2026-01-05,Resolved
+CALL00567,INC00853,Police,10,East Side,2025-09-29,Resolved
+CALL00568,INC00757,Medical,14,South Zone,2025-06-11,Resolved
+CALL00569,INC00860,Fire,13,Riverside,2026-04-02,Resolved
+CALL00570,INC00681,Police,8,Midtown,2026-02-19,Resolved
+CALL00571,INC00965,Police,7,Downtown,2026-01-24,Resolved
+CALL00572,INC00196,Fire,11,Downtown,2026-02-17,Resolved
+CALL00573,INC00533,Police,10,Downtown,2025-08-13,Resolved
+CALL00574,INC01157,Police,10,West End,2026-06-12,Resolved
+CALL00575,INC00250,Police,13,East Side,2025-06-15,Resolved
+CALL00576,INC00848,Medical,8,South Zone,2025-11-29,Resolved
+CALL00577,INC00556,Police,10,Downtown,2025-03-18,Resolved
+CALL00578,INC00205,Fire,15,Midtown,2026-03-11,Resolved
+CALL00579,INC00593,Police,10,West End,2025-09-16,Referred
+CALL00580,INC01119,Police,11,Downtown,2025-05-10,Resolved
+CALL00581,INC00270,Medical,12,Industrial Belt,2025-09-18,Resolved
+CALL00582,INC00714,Fire,18,West End,2026-04-29,Resolved
+CALL00583,INC00163,Medical,3,Midtown,2025-09-05,Resolved
+CALL00584,INC00827,Police,14,East Side,2026-05-15,Unresolved
+CALL00585,INC01069,Police,11,South Zone,2026-06-24,Resolved
+CALL00586,INC00791,Police,11,West End,2025-06-22,Resolved
+CALL00587,INC00858,Medical,9,North Zone,2025-01-12,Resolved
+CALL00588,INC00548,Police,15,Industrial Belt,2025-04-17,Resolved
+CALL00589,INC01060,Medical,12,East Side,2025-01-25,Unresolved
+CALL00590,INC00569,Police,8,Riverside,2025-06-22,Resolved
+CALL00591,INC00649,Police,12,West End,2025-04-04,Resolved
+CALL00592,INC01096,Fire,15,Midtown,2026-03-11,Resolved
+CALL00593,INC00182,Fire,9,Downtown,2025-04-29,Resolved
+CALL00594,INC00313,Police,7,Downtown,2025-12-14,Resolved
+CALL00595,INC00295,Medical,7,North Zone,2025-10-09,Resolved
+CALL00596,INC00677,Police,6,Downtown,2025-10-13,Resolved
+CALL00597,INC00582,Police,7,Downtown,2026-02-21,Referred
+CALL00598,INC00356,Police,12,Riverside,2026-06-08,Referred
+CALL00599,INC00712,Police,12,Downtown,2026-06-04,Referred
+CALL00600,INC00074,Medical,9,North Zone,2025-11-26,Unresolved
+CALL00601,INC00049,Police,14,Industrial Belt,2025-04-13,Resolved
+CALL00602,INC00349,Medical,11,North Zone,2026-04-22,Resolved
+CALL00603,INC00872,Fire,11,West End,2025-01-19,Resolved
+CALL00604,INC00702,Medical,7,North Zone,2025-07-18,Resolved
+CALL00605,INC00547,Police,9,Industrial Belt,2025-02-04,Resolved
+CALL00606,INC00426,Fire,10,Downtown,2026-05-07,Unresolved
+CALL00607,INC00840,Fire,15,West End,2026-03-03,Resolved
+CALL00608,INC01024,Police,13,Riverside,2025-06-02,Resolved
+CALL00609,INC01182,Fire,8,Riverside,2025-08-12,Resolved
+CALL00610,INC00831,Police,11,South Zone,2025-06-15,Resolved
+CALL00611,INC00573,Medical,10,West End,2026-03-06,Resolved
+CALL00612,INC00654,Medical,8,Downtown,2026-05-20,Resolved
+CALL00613,INC00864,Police,14,West End,2026-06-22,Resolved
+CALL00614,INC00991,Police,10,Riverside,2026-06-25,Unresolved
+CALL00615,INC00799,Police,12,North Zone,2025-05-10,Unresolved
+CALL00616,INC00137,Police,4,Midtown,2026-03-23,Resolved
+CALL00617,INC00075,Police,9,North Zone,2025-06-23,Resolved
+CALL00618,INC01191,Medical,3,Midtown,2026-02-22,Resolved
+CALL00619,INC00078,Medical,10,West End,2026-04-12,Resolved
+CALL00620,INC01200,Medical,8,Downtown,2025-08-18,Resolved
+CALL00621,INC00866,Police,13,South Zone,2025-01-25,Resolved
+CALL00622,INC00047,Medical,7,West End,2025-09-25,Unresolved
+CALL00623,INC01163,Medical,10,Industrial Belt,2025-04-08,Resolved
+CALL00624,INC00198,Medical,9,North Zone,2025-11-29,Unresolved
+CALL00625,INC00401,Police,7,Midtown,2026-05-02,Resolved
+CALL00626,INC00161,Police,6,Midtown,2025-02-27,Resolved
+CALL00627,INC00118,Police,7,Midtown,2026-01-05,Resolved
+CALL00628,INC00303,Police,7,Downtown,2025-04-20,Unresolved
+CALL00629,INC00476,Medical,6,Riverside,2026-03-09,Resolved
+CALL00630,INC00635,Medical,4,Downtown,2025-07-07,Resolved
+CALL00631,INC00970,Police,9,Midtown,2025-02-24,Resolved
+CALL00632,INC01177,Medical,10,Downtown,2025-01-21,Resolved
+CALL00633,INC01083,Police,11,West End,2025-11-21,Resolved
+CALL00634,INC00636,Medical,11,East Side,2026-05-05,Resolved
+CALL00635,INC00777,Medical,8,Downtown,2026-01-24,Unresolved
+CALL00636,INC00788,Medical,11,South Zone,2025-07-23,Unresolved
+CALL00637,INC01074,Medical,10,Industrial Belt,2025-05-16,Resolved
+CALL00638,INC00432,Medical,11,Midtown,2026-05-28,Unresolved
+CALL00639,INC00728,Police,10,South Zone,2026-05-06,Resolved
+CALL00640,INC00117,Fire,16,Riverside,2026-06-22,Resolved
+CALL00641,INC00692,Police,10,Downtown,2025-03-15,Referred
+CALL00642,INC00542,Police,5,Riverside,2025-04-24,Resolved
+CALL00643,INC00076,Medical,7,Riverside,2025-04-06,Resolved
+CALL00644,INC00109,Police,10,Riverside,2026-05-22,Resolved
+CALL00645,INC01071,Medical,12,Industrial Belt,2025-03-09,Resolved
+CALL00646,INC00680,Medical,8,Downtown,2026-06-23,Resolved
+CALL00647,INC00319,Medical,11,West End,2025-01-28,Resolved
+CALL00648,INC01022,Police,11,West End,2026-04-06,Resolved
+CALL00649,INC00666,Police,13,South Zone,2025-12-27,Resolved
+CALL00650,INC00159,Police,8,Downtown,2025-10-22,Resolved
+CALL00651,INC00913,Medical,5,Downtown,2025-10-13,Referred
+CALL00652,INC00162,Medical,7,Downtown,2025-07-04,Resolved
+CALL00653,INC01169,Medical,11,West End,2026-03-21,Resolved
+CALL00654,INC00732,Medical,10,Riverside,2025-03-29,Resolved
+CALL00655,INC01106,Police,11,Riverside,2025-09-24,Resolved
+CALL00656,INC01045,Police,14,North Zone,2025-11-30,Resolved
+CALL00657,INC00711,Medical,8,Downtown,2025-09-27,Referred
+CALL00658,INC00962,Medical,12,South Zone,2025-06-28,Resolved
+CALL00659,INC00979,Police,10,Midtown,2026-05-29,Resolved
+CALL00660,INC00516,Police,10,North Zone,2025-07-28,Resolved
+CALL00661,INC00583,Medical,9,Midtown,2026-06-12,Resolved
+CALL00662,INC00811,Police,6,Midtown,2025-10-24,Resolved
+CALL00663,INC00790,Medical,12,East Side,2025-03-22,Resolved
+CALL00664,INC00674,Medical,10,North Zone,2026-03-31,Unresolved
+CALL00665,INC00057,Police,14,South Zone,2025-03-19,Resolved
+CALL00666,INC00188,Police,13,West End,2025-12-08,Resolved
+CALL00667,INC00038,Police,11,Downtown,2025-03-19,Resolved
+CALL00668,INC00202,Police,12,South Zone,2025-06-06,Resolved
+CALL00669,INC00730,Medical,6,Downtown,2025-02-10,Referred
+CALL00670,INC00469,Police,13,East Side,2025-02-20,Unresolved
+CALL00671,INC00154,Police,11,West End,2025-02-07,Resolved
+CALL00672,INC00911,Police,9,East Side,2025-01-06,Resolved
+CALL00673,INC00536,Police,17,Industrial Belt,2025-06-27,Resolved
+CALL00674,INC00758,Police,12,South Zone,2025-07-26,Resolved
+CALL00675,INC01063,Police,7,Downtown,2025-10-04,Unresolved
+CALL00676,INC01042,Police,3,Midtown,2026-01-08,Unresolved
+CALL00677,INC00829,Medical,10,South Zone,2025-09-14,Resolved
+CALL00678,INC00132,Medical,9,North Zone,2025-10-23,Resolved
+CALL00679,INC00868,Police,12,Industrial Belt,2026-01-18,Unresolved
+CALL00680,INC00844,Medical,11,Industrial Belt,2026-03-02,Resolved
+CALL00681,INC00070,Medical,7,Downtown,2025-12-06,Resolved
+CALL00682,INC00587,Police,10,West End,2025-02-01,Resolved
+CALL00683,INC00020,Medical,11,South Zone,2026-04-25,Resolved
+CALL00684,INC00377,Medical,7,North Zone,2026-04-07,Resolved
+CALL00685,INC00437,Fire,13,Downtown,2025-09-07,Resolved
+CALL00686,INC00418,Police,11,Downtown,2026-02-10,Referred
+CALL00687,INC01107,Medical,11,East Side,2026-01-01,Resolved
+CALL00688,INC00014,Police,9,Midtown,2025-02-02,Resolved
+CALL00689,INC00209,Medical,10,North Zone,2025-12-14,Resolved
+CALL00690,INC01066,Police,11,West End,2025-07-30,Resolved
+CALL00691,INC00566,Medical,10,South Zone,2025-08-21,Resolved
+CALL00692,INC00314,Medical,8,North Zone,2026-05-28,Resolved
+CALL00693,INC00602,Medical,8,Riverside,2026-05-03,Resolved
+CALL00694,INC00234,Police,13,East Side,2025-03-06,Referred
+CALL00695,INC00755,Police,15,South Zone,2026-06-15,Resolved
+CALL00696,INC00500,Medical,9,Midtown,2025-04-30,Resolved
+CALL00697,INC00897,Fire,15,South Zone,2026-06-22,Resolved
+CALL00698,INC00940,Medical,8,East Side,2025-05-27,Resolved
+CALL00699,INC00112,Medical,8,Riverside,2026-05-19,Resolved
+CALL00700,INC00066,Medical,8,North Zone,2026-02-15,Unresolved
+CALL00701,INC00974,Fire,12,Downtown,2025-05-10,Resolved
+CALL00702,INC00914,Medical,8,Downtown,2025-02-08,Resolved
+CALL00703,INC00952,Medical,8,Midtown,2025-03-22,Unresolved
+CALL00704,INC00889,Police,9,Downtown,2025-01-27,Resolved
+CALL00705,INC00473,Police,12,Midtown,2026-02-10,Resolved
+CALL00706,INC00839,Medical,4,Midtown,2025-03-23,Resolved
+CALL00707,INC00224,Police,12,South Zone,2025-12-09,Resolved
+CALL00708,INC01184,Fire,17,South Zone,2025-11-21,Resolved
+CALL00709,INC00104,Medical,10,Downtown,2025-01-14,Resolved
+CALL00710,INC00870,Police,5,Riverside,2026-04-06,Resolved
+CALL00711,INC00953,Medical,2,Downtown,2026-04-25,Resolved
+CALL00712,INC00837,Police,14,East Side,2026-02-02,Resolved
+CALL00713,INC00895,Fire,24,Industrial Belt,2026-05-17,Resolved
+CALL00714,INC01188,Medical,10,Riverside,2025-09-01,Referred
+CALL00715,INC00656,Police,7,Downtown,2026-03-01,Resolved
+CALL00716,INC00186,Medical,11,Riverside,2026-01-03,Resolved
+CALL00717,INC00362,Police,6,Midtown,2025-03-24,Resolved
+CALL00718,INC00136,Medical,12,West End,2025-06-29,Referred
+CALL00719,INC00111,Police,11,East Side,2025-09-05,Resolved
+CALL00720,INC00229,Police,14,Industrial Belt,2025-11-20,Resolved
+CALL00721,INC01033,Medical,8,Midtown,2026-01-22,Referred
+CALL00722,INC00281,Fire,11,Riverside,2026-01-16,Resolved
+CALL00723,INC00367,Medical,15,Industrial Belt,2025-09-05,Resolved
+CALL00724,INC00108,Medical,6,Downtown,2025-09-07,Resolved
+CALL00725,INC00030,Medical,10,South Zone,2026-01-19,Referred
+CALL00726,INC00413,Medical,10,Midtown,2025-01-13,Resolved
+CALL00727,INC00023,Police,7,Midtown,2026-05-28,Referred
+CALL00728,INC00019,Police,11,Midtown,2025-06-13,Resolved
+CALL00729,INC01097,Police,14,West End,2025-08-01,Resolved
+CALL00730,INC00926,Medical,8,West End,2025-01-12,Resolved
+CALL00731,INC01159,Medical,12,West End,2025-04-14,Referred
+CALL00732,INC00696,Police,7,North Zone,2026-03-25,Resolved
+CALL00733,INC01141,Police,10,Riverside,2025-09-14,Resolved
+CALL00734,INC00701,Police,6,Midtown,2026-02-27,Resolved
+CALL00735,INC00421,Police,12,Riverside,2025-09-07,Resolved
+CALL00736,INC00683,Police,13,West End,2025-01-10,Resolved
+CALL00737,INC00278,Police,19,Industrial Belt,2026-02-20,Unresolved
+CALL00738,INC00461,Medical,14,East Side,2025-04-08,Unresolved
+CALL00739,INC00044,Medical,9,West End,2026-06-28,Resolved
+CALL00740,INC00088,Police,6,Downtown,2026-04-24,Resolved
+CALL00741,INC00407,Medical,11,South Zone,2026-04-08,Unresolved
+CALL00742,INC00747,Police,8,Midtown,2026-01-15,Resolved
+CALL00743,INC00607,Fire,20,West End,2025-03-14,Unresolved
+CALL00744,INC00562,Police,4,Downtown,2025-03-25,Unresolved
+CALL00745,INC00283,Medical,12,Downtown,2025-05-02,Resolved
+CALL00746,INC01030,Police,12,West End,2025-08-07,Referred
+CALL00747,INC01091,Medical,5,Downtown,2025-04-01,Resolved
+CALL00748,INC00936,Police,12,North Zone,2025-09-01,Unresolved
+CALL00749,INC00541,Medical,10,Downtown,2025-11-29,Resolved
+CALL00750,INC00466,Medical,7,Downtown,2025-04-06,Unresolved
+CALL00751,INC00534,Medical,8,Industrial Belt,2025-08-27,Resolved
+CALL00752,INC01088,Police,8,Downtown,2025-02-11,Resolved
+CALL00753,INC00235,Fire,15,Midtown,2025-03-28,Resolved
+CALL00754,INC01116,Police,9,Downtown,2025-12-23,Resolved
+CALL00755,INC00959,Police,8,Midtown,2025-03-14,Resolved
+CALL00756,INC00256,Police,15,South Zone,2025-12-10,Unresolved
+CALL00757,INC00203,Police,10,Midtown,2025-04-09,Resolved
+CALL00758,INC00736,Police,10,Downtown,2026-06-02,Resolved
+CALL00759,INC00236,Fire,13,Riverside,2026-06-21,Unresolved
+CALL00760,INC01021,Medical,8,North Zone,2025-09-02,Resolved
+CALL00761,INC00647,Medical,7,East Side,2025-04-01,Resolved
+CALL00762,INC01043,Medical,9,South Zone,2026-04-10,Resolved
+CALL00763,INC01044,Police,16,Industrial Belt,2025-01-30,Resolved
+CALL00764,INC01149,Medical,7,Downtown,2026-05-16,Resolved
+CALL00765,INC00638,Police,9,Midtown,2026-03-25,Resolved
+CALL00766,INC01059,Fire,19,North Zone,2025-01-17,Unresolved
+CALL00767,INC00903,Fire,13,Midtown,2025-05-19,Resolved
+CALL00768,INC00806,Medical,12,East Side,2025-11-03,Resolved
+CALL00769,INC00530,Police,5,Midtown,2025-03-31,Resolved
+CALL00770,INC00233,Medical,8,West End,2025-02-12,Referred
+CALL00771,INC00929,Medical,13,North Zone,2026-05-07,Unresolved
+CALL00772,INC00039,Medical,12,Industrial Belt,2025-04-07,Resolved
+CALL00773,INC01168,Medical,16,Industrial Belt,2026-04-24,Referred
+CALL00774,INC00222,Fire,11,Downtown,2026-04-17,Referred
+CALL00775,INC00544,Fire,19,South Zone,2026-03-25,Resolved
+CALL00776,INC00122,Medical,10,East Side,2026-02-15,Referred
+CALL00777,INC00113,Medical,10,North Zone,2025-11-10,Unresolved
+CALL00778,INC00686,Medical,11,North Zone,2026-01-19,Resolved
+CALL00779,INC01055,Fire,18,North Zone,2025-06-03,Unresolved
+CALL00780,INC00795,Police,11,Downtown,2025-08-29,Resolved

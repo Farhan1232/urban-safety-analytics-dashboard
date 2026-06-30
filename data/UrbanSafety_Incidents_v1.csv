@@ -1,0 +1,1201 @@
+Incident_ID,Incident_Type,Area,Date,Time,Severity,Reported_By
+INC00001,Theft,West End,2025-10-09,21:15,Low,Citizen
+INC00002,Accident,Downtown,2025-03-31,18:37,Medium,Citizen
+INC00003,Theft,Downtown,2025-01-28,22:35,Low,Camera
+INC00004,Assault,Riverside,2026-04-05,23:37,High,Camera
+INC00005,Medical_Emergency,Downtown,2026-03-09,17:21,High,Citizen
+INC00006,Assault,Industrial Belt,2025-04-05,17:24,Medium,Citizen
+INC00007,Theft,South Zone,2025-02-14,23:46,Medium,Officer
+INC00008,Assault,Industrial Belt,2025-10-28,22:53,High,Officer
+INC00009,Theft,Riverside,2025-08-22,16:49,Medium,Dispatch
+INC00010,Medical_Emergency,Midtown,2026-01-25,21:17,High,Officer
+INC00011,Assault,South Zone,2025-08-03,16:42,High,Camera
+INC00012,Theft,Riverside,2025-06-25,16:34,Low,Citizen
+INC00013,Fire_Incident,South Zone,2025-08-13,20:43,High,Camera
+INC00014,Theft,Midtown,2025-02-02,09:51,Medium,Citizen
+INC00015,Medical_Emergency,Downtown,2025-11-19,10:13,High,Citizen
+INC00016,Assault,Midtown,2025-09-29,16:08,Medium,Camera
+INC00017,Accident,West End,2026-03-15,13:57,High,Citizen
+INC00018,Fire_Incident,North Zone,2026-06-06,20:31,High,Camera
+INC00019,Theft,Midtown,2025-06-13,14:50,Medium,Officer
+INC00020,Accident,South Zone,2026-04-25,11:33,Medium,Dispatch
+INC00021,Theft,Midtown,2025-04-28,23:43,Medium,Camera
+INC00022,Theft,South Zone,2025-06-11,17:29,Low,Dispatch
+INC00023,Theft,Midtown,2026-05-28,19:48,Low,Officer
+INC00024,Accident,Downtown,2026-06-04,11:38,Low,Citizen
+INC00025,Accident,Riverside,2026-06-28,16:58,Low,Officer
+INC00026,Theft,East Side,2026-01-07,19:56,Medium,Citizen
+INC00027,Accident,North Zone,2025-03-22,13:05,High,Officer
+INC00028,Accident,Downtown,2025-05-09,20:08,High,Officer
+INC00029,Theft,West End,2026-03-10,15:13,Low,Camera
+INC00030,Accident,South Zone,2026-01-18,17:28,High,Citizen
+INC00031,Theft,North Zone,2025-01-22,15:37,Low,Officer
+INC00032,Accident,Downtown,2025-03-02,23:14,Low,Dispatch
+INC00033,Theft,Midtown,2025-09-01,18:17,Medium,Citizen
+INC00034,Fire_Incident,Downtown,2026-04-30,13:15,High,Camera
+INC00035,Theft,Downtown,2026-03-18,23:22,Medium,Citizen
+INC00036,Theft,Midtown,2025-04-11,12:03,Medium,Camera
+INC00037,Theft,Midtown,2025-07-16,20:12,Medium,Citizen
+INC00038,Assault,Downtown,2025-03-19,09:28,Medium,Citizen
+INC00039,Medical_Emergency,Industrial Belt,2025-04-06,12:59,Medium,Citizen
+INC00040,Theft,East Side,2026-02-15,19:57,Low,Citizen
+INC00041,Assault,Downtown,2026-04-11,22:18,High,Camera
+INC00042,Medical_Emergency,Riverside,2026-05-14,19:09,Medium,Citizen
+INC00043,Accident,Industrial Belt,2025-03-04,18:47,Medium,Citizen
+INC00044,Accident,West End,2026-06-28,17:10,Low,Dispatch
+INC00045,Theft,Downtown,2025-03-11,11:43,Low,Citizen
+INC00046,Accident,Industrial Belt,2025-02-10,15:39,Low,Citizen
+INC00047,Accident,West End,2025-09-25,16:13,High,Camera
+INC00048,Assault,North Zone,2025-11-04,23:29,High,Dispatch
+INC00049,Theft,Industrial Belt,2025-04-13,20:04,Low,Officer
+INC00050,Assault,Downtown,2025-03-12,10:56,Medium,Citizen
+INC00051,Medical_Emergency,Downtown,2025-11-06,20:39,Medium,Officer
+INC00052,Fire_Incident,West End,2025-04-17,17:56,High,Citizen
+INC00053,Accident,Midtown,2025-06-09,15:17,Medium,Officer
+INC00054,Theft,Riverside,2025-09-28,22:32,Medium,Citizen
+INC00055,Theft,Midtown,2026-03-10,23:53,Medium,Citizen
+INC00056,Theft,South Zone,2025-09-26,23:10,Medium,Officer
+INC00057,Theft,South Zone,2025-03-19,14:56,Low,Officer
+INC00058,Accident,Midtown,2025-06-01,17:27,Low,Citizen
+INC00059,Fire_Incident,South Zone,2025-02-10,20:57,High,Citizen
+INC00060,Theft,North Zone,2026-02-21,23:39,Low,Dispatch
+INC00061,Theft,North Zone,2025-07-01,16:56,Medium,Citizen
+INC00062,Assault,Riverside,2026-02-26,18:51,Medium,Citizen
+INC00063,Theft,Midtown,2025-02-09,13:54,Medium,Citizen
+INC00064,Assault,Midtown,2025-11-09,13:52,Medium,Citizen
+INC00065,Assault,West End,2025-10-13,23:55,Medium,Dispatch
+INC00066,Accident,North Zone,2026-02-14,23:43,High,Citizen
+INC00067,Medical_Emergency,Downtown,2025-09-25,18:11,High,Citizen
+INC00068,Assault,West End,2025-11-18,23:27,Medium,Citizen
+INC00069,Theft,West End,2026-03-23,20:00,Low,Citizen
+INC00070,Accident,Downtown,2025-12-05,15:39,Medium,Officer
+INC00071,Medical_Emergency,Downtown,2026-06-04,20:19,High,Citizen
+INC00072,Accident,Riverside,2025-07-16,23:26,High,Dispatch
+INC00073,Medical_Emergency,Riverside,2025-11-05,18:25,Medium,Citizen
+INC00074,Medical_Emergency,North Zone,2025-11-26,23:29,High,Citizen
+INC00075,Assault,North Zone,2025-06-23,05:42,Medium,Citizen
+INC00076,Accident,Riverside,2025-04-06,23:52,Low,Camera
+INC00077,Theft,North Zone,2025-01-26,19:02,Low,Dispatch
+INC00078,Accident,West End,2026-04-12,17:26,High,Officer
+INC00079,Assault,Riverside,2026-02-14,19:15,Medium,Officer
+INC00080,Accident,Downtown,2025-04-20,09:49,Medium,Citizen
+INC00081,Accident,Midtown,2026-04-21,17:03,High,Citizen
+INC00082,Assault,Midtown,2026-04-21,20:42,High,Dispatch
+INC00083,Accident,Midtown,2026-06-01,23:27,High,Citizen
+INC00084,Medical_Emergency,Downtown,2026-04-06,16:16,Medium,Camera
+INC00085,Medical_Emergency,North Zone,2026-05-12,14:40,Medium,Citizen
+INC00086,Theft,Downtown,2025-10-06,16:21,Medium,Dispatch
+INC00087,Theft,Downtown,2026-01-28,23:44,Low,Camera
+INC00088,Assault,Downtown,2026-04-23,20:26,Medium,Citizen
+INC00089,Medical_Emergency,South Zone,2025-01-21,16:54,High,Officer
+INC00090,Theft,Industrial Belt,2026-02-04,21:54,Medium,Officer
+INC00091,Medical_Emergency,Riverside,2025-08-14,19:31,Medium,Citizen
+INC00092,Assault,East Side,2026-02-19,23:46,Medium,Camera
+INC00093,Fire_Incident,Midtown,2025-01-28,15:58,High,Officer
+INC00094,Theft,West End,2026-03-15,17:08,Medium,Citizen
+INC00095,Assault,North Zone,2026-04-11,17:20,High,Camera
+INC00096,Accident,South Zone,2026-03-08,11:16,Low,Officer
+INC00097,Theft,Riverside,2025-12-25,20:14,Low,Camera
+INC00098,Accident,West End,2025-09-11,20:12,Low,Officer
+INC00099,Assault,North Zone,2025-04-28,19:36,Medium,Officer
+INC00100,Assault,North Zone,2025-04-28,17:49,Medium,Dispatch
+INC00101,Theft,Downtown,2025-11-16,11:36,Medium,Citizen
+INC00102,Theft,Riverside,2025-09-06,16:06,Medium,Dispatch
+INC00103,Theft,West End,2025-02-12,17:22,Medium,Officer
+INC00104,Accident,Downtown,2025-01-13,14:54,Medium,Camera
+INC00105,Fire_Incident,Downtown,2026-04-16,18:45,High,Citizen
+INC00106,Fire_Incident,Riverside,2025-10-04,21:39,High,Officer
+INC00107,Accident,Midtown,2025-11-27,23:54,Low,Camera
+INC00108,Medical_Emergency,Downtown,2025-09-07,19:48,High,Officer
+INC00109,Assault,Riverside,2026-05-22,20:54,High,Citizen
+INC00110,Medical_Emergency,North Zone,2025-12-15,18:17,High,Officer
+INC00111,Theft,East Side,2025-09-05,09:46,Medium,Officer
+INC00112,Accident,Riverside,2026-05-18,18:28,Low,Citizen
+INC00113,Accident,North Zone,2025-11-10,19:42,High,Citizen
+INC00114,Assault,West End,2025-12-05,23:22,High,Citizen
+INC00115,Theft,North Zone,2025-07-17,18:20,Low,Camera
+INC00116,Accident,Industrial Belt,2025-07-16,20:13,High,Officer
+INC00117,Fire_Incident,Riverside,2026-06-22,18:38,High,Dispatch
+INC00118,Theft,Midtown,2026-01-05,13:11,Medium,Citizen
+INC00119,Theft,East Side,2025-02-25,23:35,Medium,Camera
+INC00120,Medical_Emergency,Downtown,2026-05-18,22:06,Medium,Officer
+INC00121,Assault,East Side,2025-07-08,22:03,High,Dispatch
+INC00122,Medical_Emergency,East Side,2026-02-15,14:31,Medium,Officer
+INC00123,Theft,Riverside,2025-11-08,23:05,Low,Citizen
+INC00124,Accident,Riverside,2025-08-20,11:49,High,Citizen
+INC00125,Theft,Midtown,2026-03-16,21:19,Low,Officer
+INC00126,Fire_Incident,Riverside,2025-08-01,23:40,High,Citizen
+INC00127,Theft,Downtown,2025-03-18,14:10,Low,Citizen
+INC00128,Assault,Riverside,2025-02-03,16:14,High,Camera
+INC00129,Assault,Riverside,2025-08-28,19:59,High,Camera
+INC00130,Accident,West End,2025-07-22,16:27,Low,Officer
+INC00131,Medical_Emergency,West End,2025-05-26,11:04,Medium,Citizen
+INC00132,Accident,North Zone,2025-10-23,19:28,Low,Officer
+INC00133,Assault,North Zone,2025-10-06,13:32,High,Citizen
+INC00134,Medical_Emergency,West End,2025-11-27,21:38,High,Citizen
+INC00135,Accident,North Zone,2025-01-22,14:48,High,Camera
+INC00136,Accident,West End,2025-06-29,23:30,High,Officer
+INC00137,Theft,Midtown,2026-03-23,15:40,Medium,Dispatch
+INC00138,Assault,East Side,2025-11-25,17:42,Medium,Dispatch
+INC00139,Accident,South Zone,2025-10-23,23:42,Medium,Camera
+INC00140,Assault,West End,2025-11-19,12:16,High,Citizen
+INC00141,Medical_Emergency,Midtown,2025-01-02,20:42,High,Citizen
+INC00142,Assault,Downtown,2026-05-26,23:40,High,Camera
+INC00143,Accident,North Zone,2025-10-22,10:28,High,Officer
+INC00144,Accident,Downtown,2025-09-03,19:45,Low,Citizen
+INC00145,Assault,Downtown,2025-08-19,20:53,Medium,Officer
+INC00146,Medical_Emergency,Downtown,2026-05-26,22:59,High,Officer
+INC00147,Medical_Emergency,North Zone,2026-04-29,12:15,High,Officer
+INC00148,Fire_Incident,South Zone,2026-06-05,12:47,High,Dispatch
+INC00149,Medical_Emergency,North Zone,2026-03-01,21:21,High,Camera
+INC00150,Theft,North Zone,2026-05-17,20:55,Low,Citizen
+INC00151,Assault,East Side,2026-01-22,20:29,High,Dispatch
+INC00152,Theft,Industrial Belt,2026-01-28,20:14,Medium,Citizen
+INC00153,Accident,Riverside,2026-01-26,15:24,High,Camera
+INC00154,Theft,West End,2025-02-07,20:08,Medium,Dispatch
+INC00155,Assault,Midtown,2026-06-23,20:58,High,Citizen
+INC00156,Medical_Emergency,Downtown,2025-06-08,15:04,High,Camera
+INC00157,Accident,North Zone,2026-02-12,23:41,Low,Dispatch
+INC00158,Medical_Emergency,Midtown,2026-01-25,21:20,High,Dispatch
+INC00159,Theft,Downtown,2025-10-22,13:14,Low,Citizen
+INC00160,Accident,Downtown,2025-04-13,22:28,Low,Camera
+INC00161,Theft,Midtown,2025-02-27,14:18,Medium,Citizen
+INC00162,Accident,Downtown,2025-07-04,22:10,Low,Citizen
+INC00163,Accident,Midtown,2025-09-04,23:31,High,Citizen
+INC00164,Theft,East Side,2025-09-19,14:42,Low,Dispatch
+INC00165,Theft,East Side,2025-06-11,23:04,Medium,Dispatch
+INC00166,Theft,Industrial Belt,2026-03-11,21:44,Medium,Citizen
+INC00167,Fire_Incident,North Zone,2026-05-10,23:06,High,Citizen
+INC00168,Theft,South Zone,2025-10-30,23:01,Medium,Citizen
+INC00169,Accident,West End,2025-02-20,17:58,High,Camera
+INC00170,Medical_Emergency,Midtown,2025-08-24,15:38,High,Citizen
+INC00171,Theft,Downtown,2025-05-21,14:40,Low,Dispatch
+INC00172,Theft,West End,2026-03-28,14:02,Medium,Camera
+INC00173,Theft,Downtown,2026-03-02,18:11,Low,Citizen
+INC00174,Fire_Incident,West End,2026-06-28,20:32,High,Camera
+INC00175,Medical_Emergency,North Zone,2026-05-09,20:51,High,Camera
+INC00176,Theft,South Zone,2025-03-19,23:09,Low,Dispatch
+INC00177,Fire_Incident,Riverside,2026-01-10,19:05,High,Citizen
+INC00178,Assault,East Side,2025-09-26,23:37,High,Camera
+INC00179,Theft,Industrial Belt,2025-08-28,17:30,Low,Officer
+INC00180,Assault,Industrial Belt,2025-08-15,23:41,Medium,Officer
+INC00181,Accident,East Side,2026-02-23,22:07,Low,Citizen
+INC00182,Fire_Incident,Downtown,2025-04-29,14:06,High,Dispatch
+INC00183,Assault,Downtown,2026-03-06,13:37,Medium,Dispatch
+INC00184,Medical_Emergency,West End,2026-02-22,21:17,Medium,Camera
+INC00185,Assault,North Zone,2025-08-30,17:54,High,Citizen
+INC00186,Accident,Riverside,2026-01-03,22:03,Medium,Citizen
+INC00187,Fire_Incident,Industrial Belt,2026-04-11,21:05,High,Officer
+INC00188,Theft,West End,2025-12-08,18:15,Low,Camera
+INC00189,Medical_Emergency,North Zone,2025-08-01,14:37,Medium,Camera
+INC00190,Medical_Emergency,North Zone,2025-01-03,11:17,Medium,Dispatch
+INC00191,Medical_Emergency,West End,2025-04-23,16:42,Medium,Citizen
+INC00192,Medical_Emergency,South Zone,2025-11-28,23:01,Medium,Citizen
+INC00193,Assault,Downtown,2025-04-27,20:47,Medium,Officer
+INC00194,Accident,Midtown,2025-04-22,12:28,High,Citizen
+INC00195,Accident,West End,2026-06-18,19:19,Medium,Officer
+INC00196,Fire_Incident,Downtown,2026-02-16,20:27,High,Officer
+INC00197,Theft,Midtown,2025-03-24,14:20,Low,Citizen
+INC00198,Accident,North Zone,2025-11-29,19:24,High,Officer
+INC00199,Accident,East Side,2025-04-12,19:50,High,Citizen
+INC00200,Medical_Emergency,West End,2025-08-09,13:27,High,Dispatch
+INC00201,Medical_Emergency,South Zone,2026-02-13,20:26,Medium,Citizen
+INC00202,Theft,South Zone,2025-06-06,21:43,Medium,Citizen
+INC00203,Theft,Midtown,2025-04-09,23:47,Medium,Camera
+INC00204,Accident,West End,2025-12-04,23:42,Low,Citizen
+INC00205,Fire_Incident,Midtown,2026-03-10,12:55,High,Dispatch
+INC00206,Assault,West End,2026-06-04,14:13,Medium,Officer
+INC00207,Theft,North Zone,2026-01-12,21:07,Medium,Officer
+INC00208,Medical_Emergency,Midtown,2025-01-27,21:38,High,Citizen
+INC00209,Accident,North Zone,2025-12-14,21:22,Low,Citizen
+INC00210,Accident,Downtown,2025-03-13,23:09,High,Officer
+INC00211,Accident,Downtown,2025-08-09,21:24,Medium,Citizen
+INC00212,Assault,Downtown,2025-11-29,23:49,Medium,Dispatch
+INC00213,Accident,Downtown,2025-02-20,23:43,Low,Citizen
+INC00214,Assault,West End,2026-03-29,22:26,High,Citizen
+INC00215,Assault,East Side,2025-04-24,17:18,High,Officer
+INC00216,Theft,South Zone,2025-02-26,22:00,Low,Citizen
+INC00217,Theft,North Zone,2025-09-19,15:18,Medium,Citizen
+INC00218,Assault,East Side,2025-05-13,17:24,Medium,Officer
+INC00219,Medical_Emergency,Midtown,2025-03-15,16:25,Medium,Citizen
+INC00220,Theft,East Side,2025-11-17,19:36,Medium,Officer
+INC00221,Assault,Riverside,2025-04-28,23:25,Medium,Dispatch
+INC00222,Fire_Incident,Downtown,2026-04-17,09:53,High,Citizen
+INC00223,Theft,Midtown,2026-02-15,22:33,Low,Citizen
+INC00224,Assault,South Zone,2025-12-08,10:49,Medium,Citizen
+INC00225,Accident,West End,2025-07-18,16:57,Medium,Citizen
+INC00226,Accident,Industrial Belt,2025-06-01,23:15,Low,Citizen
+INC00227,Accident,North Zone,2025-03-19,19:11,High,Officer
+INC00228,Accident,Riverside,2026-04-05,13:43,High,Officer
+INC00229,Assault,Industrial Belt,2025-11-20,15:09,High,Citizen
+INC00230,Theft,South Zone,2025-10-09,22:37,Low,Citizen
+INC00231,Assault,Downtown,2025-02-08,15:03,High,Camera
+INC00232,Medical_Emergency,Downtown,2025-04-03,20:39,High,Officer
+INC00233,Medical_Emergency,West End,2025-02-12,19:28,Medium,Citizen
+INC00234,Theft,East Side,2025-03-05,15:28,Low,Camera
+INC00235,Fire_Incident,Midtown,2025-03-28,23:32,High,Citizen
+INC00236,Fire_Incident,Riverside,2026-06-21,22:33,High,Citizen
+INC00237,Assault,Midtown,2025-12-13,08:43,Medium,Camera
+INC00238,Theft,West End,2025-04-07,19:35,Medium,Citizen
+INC00239,Accident,Riverside,2025-06-03,15:21,Low,Officer
+INC00240,Assault,Downtown,2026-02-06,23:08,Medium,Citizen
+INC00241,Medical_Emergency,South Zone,2025-05-11,15:42,Medium,Officer
+INC00242,Assault,South Zone,2026-01-07,18:19,Medium,Dispatch
+INC00243,Accident,South Zone,2025-07-16,21:14,Low,Citizen
+INC00244,Medical_Emergency,North Zone,2026-06-04,23:49,Medium,Officer
+INC00245,Accident,Midtown,2026-01-21,12:09,Low,Citizen
+INC00246,Accident,Riverside,2025-06-19,17:46,Medium,Citizen
+INC00247,Accident,South Zone,2026-03-31,16:39,Medium,Camera
+INC00248,Theft,Midtown,2025-09-02,15:19,Medium,Dispatch
+INC00249,Accident,North Zone,2026-03-28,23:29,Medium,Camera
+INC00250,Assault,East Side,2025-06-15,21:52,Medium,Camera
+INC00251,Theft,Downtown,2026-05-08,12:55,Medium,Officer
+INC00252,Medical_Emergency,Downtown,2025-05-08,23:18,Medium,Camera
+INC00253,Medical_Emergency,North Zone,2025-05-31,23:53,High,Citizen
+INC00254,Medical_Emergency,Midtown,2025-12-24,23:59,Medium,Citizen
+INC00255,Assault,South Zone,2026-01-31,11:05,High,Citizen
+INC00256,Theft,South Zone,2025-12-10,16:50,Low,Citizen
+INC00257,Medical_Emergency,North Zone,2025-05-23,23:48,High,Citizen
+INC00258,Theft,Downtown,2025-09-20,15:13,Low,Officer
+INC00259,Accident,Riverside,2025-04-24,21:49,Medium,Citizen
+INC00260,Theft,Downtown,2026-04-14,22:04,Low,Camera
+INC00261,Accident,East Side,2026-06-12,14:36,Low,Camera
+INC00262,Theft,North Zone,2025-12-28,18:15,Medium,Citizen
+INC00263,Accident,Riverside,2026-01-05,02:04,High,Officer
+INC00264,Accident,Midtown,2025-01-21,13:24,Medium,Citizen
+INC00265,Assault,South Zone,2025-01-17,17:22,Medium,Citizen
+INC00266,Accident,Riverside,2025-12-07,12:08,Low,Citizen
+INC00267,Accident,South Zone,2026-04-21,23:44,Medium,Officer
+INC00268,Theft,Midtown,2026-04-14,11:02,Medium,Citizen
+INC00269,Medical_Emergency,Midtown,2025-11-20,16:59,High,Officer
+INC00270,Accident,Industrial Belt,2025-09-17,19:02,High,Citizen
+INC00271,Medical_Emergency,South Zone,2025-12-06,23:17,Medium,Camera
+INC00272,Assault,South Zone,2026-03-27,11:57,High,Citizen
+INC00273,Accident,Downtown,2026-01-12,23:59,High,Citizen
+INC00274,Assault,Downtown,2026-03-17,19:38,Medium,Officer
+INC00275,Theft,South Zone,2025-10-30,14:19,Medium,Officer
+INC00276,Accident,South Zone,2025-12-26,21:28,Low,Camera
+INC00277,Accident,Midtown,2026-03-22,19:17,High,Dispatch
+INC00278,Theft,Industrial Belt,2026-02-20,15:23,Low,Dispatch
+INC00279,Accident,Downtown,2026-03-25,19:02,Low,Citizen
+INC00280,Assault,Midtown,2026-01-28,17:36,Medium,Officer
+INC00281,Fire_Incident,Riverside,2026-01-16,19:28,High,Officer
+INC00282,Assault,East Side,2025-10-13,22:15,Medium,Citizen
+INC00283,Accident,Downtown,2025-05-01,23:16,Medium,Camera
+INC00284,Accident,North Zone,2026-05-18,12:12,Low,Citizen
+INC00285,Theft,Downtown,2026-04-01,23:05,Medium,Officer
+INC00286,Accident,Riverside,2025-10-25,09:57,Medium,Dispatch
+INC00287,Fire_Incident,Riverside,2025-06-28,18:50,High,Officer
+INC00288,Theft,Downtown,2025-05-23,21:15,Medium,Citizen
+INC00289,Assault,West End,2025-05-13,20:39,Medium,Citizen
+INC00290,Accident,South Zone,2026-05-06,15:33,Medium,Camera
+INC00291,Theft,Midtown,2025-11-21,17:41,Low,Citizen
+INC00292,Assault,Riverside,2025-07-06,16:49,Medium,Citizen
+INC00293,Theft,Midtown,2025-05-08,16:33,Low,Citizen
+INC00294,Fire_Incident,Downtown,2025-08-19,23:22,High,Camera
+INC00295,Accident,North Zone,2025-10-09,20:08,High,Citizen
+INC00296,Accident,East Side,2025-06-22,15:37,High,Citizen
+INC00297,Accident,West End,2025-12-12,23:53,High,Citizen
+INC00298,Theft,Midtown,2025-09-29,20:41,Low,Camera
+INC00299,Accident,South Zone,2026-05-25,23:56,High,Officer
+INC00300,Theft,West End,2025-09-08,22:51,Medium,Citizen
+INC00301,Theft,Downtown,2026-03-27,14:26,Medium,Officer
+INC00302,Theft,South Zone,2025-11-23,16:46,Medium,Dispatch
+INC00303,Assault,Downtown,2025-04-19,22:20,Medium,Officer
+INC00304,Theft,North Zone,2025-04-10,22:03,Medium,Dispatch
+INC00305,Assault,Midtown,2025-06-13,18:52,High,Dispatch
+INC00306,Theft,Riverside,2025-06-13,19:31,Medium,Officer
+INC00307,Theft,South Zone,2026-02-07,23:32,Medium,Dispatch
+INC00308,Assault,North Zone,2025-02-21,16:18,High,Officer
+INC00309,Accident,Midtown,2025-10-20,21:34,Low,Camera
+INC00310,Medical_Emergency,South Zone,2026-01-10,17:48,High,Citizen
+INC00311,Accident,South Zone,2025-07-19,17:23,High,Citizen
+INC00312,Assault,South Zone,2025-10-14,23:52,Medium,Citizen
+INC00313,Assault,Downtown,2025-12-14,23:35,High,Camera
+INC00314,Accident,North Zone,2026-05-28,23:02,Low,Citizen
+INC00315,Medical_Emergency,Riverside,2026-06-16,23:29,Medium,Officer
+INC00316,Assault,East Side,2025-11-23,19:10,High,Dispatch
+INC00317,Theft,Riverside,2025-12-11,22:32,Medium,Camera
+INC00318,Medical_Emergency,North Zone,2026-01-13,17:21,Medium,Dispatch
+INC00319,Medical_Emergency,West End,2025-01-28,20:38,High,Citizen
+INC00320,Fire_Incident,West End,2025-08-22,18:46,High,Officer
+INC00321,Accident,Downtown,2026-01-25,19:09,High,Citizen
+INC00322,Accident,West End,2025-07-15,21:01,Medium,Citizen
+INC00323,Accident,Downtown,2026-02-25,14:32,High,Dispatch
+INC00324,Accident,Midtown,2025-03-05,23:45,Low,Officer
+INC00325,Fire_Incident,West End,2026-05-05,13:33,High,Citizen
+INC00326,Medical_Emergency,Downtown,2025-12-17,12:34,High,Camera
+INC00327,Accident,Midtown,2025-09-28,23:39,Medium,Citizen
+INC00328,Accident,North Zone,2025-08-19,22:19,Medium,Camera
+INC00329,Assault,Riverside,2026-05-07,22:22,High,Citizen
+INC00330,Accident,West End,2026-02-09,22:52,Medium,Dispatch
+INC00331,Theft,Midtown,2025-10-22,18:45,Low,Citizen
+INC00332,Theft,East Side,2026-05-06,14:13,Low,Camera
+INC00333,Accident,North Zone,2025-10-06,19:08,Low,Officer
+INC00334,Theft,West End,2026-06-28,15:14,Low,Citizen
+INC00335,Accident,South Zone,2025-04-13,23:43,Low,Citizen
+INC00336,Fire_Incident,West End,2026-02-21,18:41,High,Officer
+INC00337,Fire_Incident,North Zone,2025-11-25,14:18,High,Dispatch
+INC00338,Accident,Downtown,2025-02-08,17:58,Low,Citizen
+INC00339,Fire_Incident,Midtown,2025-02-07,21:53,High,Camera
+INC00340,Accident,Downtown,2025-10-24,16:56,Low,Citizen
+INC00341,Theft,West End,2025-12-10,14:18,Medium,Dispatch
+INC00342,Assault,West End,2025-05-18,20:54,High,Citizen
+INC00343,Assault,Midtown,2026-04-15,20:41,High,Camera
+INC00344,Assault,Downtown,2025-10-30,16:36,Medium,Citizen
+INC00345,Medical_Emergency,Midtown,2026-03-14,16:32,High,Citizen
+INC00346,Theft,Riverside,2025-05-24,20:30,Medium,Dispatch
+INC00347,Assault,Downtown,2026-04-03,11:48,High,Dispatch
+INC00348,Accident,North Zone,2025-01-12,11:16,High,Citizen
+INC00349,Accident,North Zone,2026-04-22,15:19,Low,Citizen
+INC00350,Medical_Emergency,East Side,2025-11-15,17:44,Medium,Officer
+INC00351,Assault,Industrial Belt,2025-08-15,20:14,Medium,Officer
+INC00352,Fire_Incident,East Side,2026-01-18,23:26,High,Camera
+INC00353,Medical_Emergency,Midtown,2025-09-11,23:43,Medium,Officer
+INC00354,Assault,East Side,2025-04-25,18:03,Medium,Officer
+INC00355,Assault,Downtown,2026-06-17,18:28,Medium,Camera
+INC00356,Assault,Riverside,2026-06-07,13:28,Medium,Citizen
+INC00357,Assault,East Side,2025-03-01,18:35,High,Camera
+INC00358,Theft,South Zone,2025-09-18,17:52,Low,Camera
+INC00359,Theft,West End,2025-12-19,20:44,Low,Officer
+INC00360,Medical_Emergency,Downtown,2026-04-29,14:02,High,Citizen
+INC00361,Accident,Riverside,2026-03-07,21:23,Medium,Citizen
+INC00362,Assault,Midtown,2025-03-24,23:43,Medium,Officer
+INC00363,Theft,South Zone,2026-02-07,18:33,Low,Camera
+INC00364,Theft,North Zone,2025-01-24,21:19,Medium,Camera
+INC00365,Accident,West End,2025-08-24,22:15,Medium,Citizen
+INC00366,Fire_Incident,North Zone,2025-04-26,16:02,High,Officer
+INC00367,Medical_Emergency,Industrial Belt,2025-09-04,20:13,Medium,Citizen
+INC00368,Accident,Downtown,2025-02-19,19:15,High,Citizen
+INC00369,Accident,South Zone,2025-02-27,19:08,High,Dispatch
+INC00370,Medical_Emergency,North Zone,2025-11-23,15:36,High,Citizen
+INC00371,Fire_Incident,Midtown,2026-06-18,19:14,High,Citizen
+INC00372,Fire_Incident,Downtown,2025-06-29,21:40,High,Officer
+INC00373,Assault,Downtown,2026-01-26,23:50,High,Camera
+INC00374,Theft,South Zone,2025-07-08,23:48,Medium,Citizen
+INC00375,Medical_Emergency,North Zone,2025-05-28,23:51,High,Dispatch
+INC00376,Fire_Incident,West End,2026-06-27,15:08,High,Citizen
+INC00377,Accident,North Zone,2026-04-06,23:54,Medium,Citizen
+INC00378,Theft,Riverside,2025-10-02,19:24,Low,Dispatch
+INC00379,Accident,Downtown,2025-08-11,23:30,Low,Dispatch
+INC00380,Fire_Incident,South Zone,2025-01-16,14:13,High,Dispatch
+INC00381,Fire_Incident,Downtown,2026-05-06,14:58,High,Camera
+INC00382,Assault,Riverside,2025-09-03,16:35,High,Camera
+INC00383,Accident,South Zone,2026-01-03,08:19,Medium,Citizen
+INC00384,Assault,Midtown,2026-04-26,16:48,High,Dispatch
+INC00385,Assault,South Zone,2025-08-15,15:47,Medium,Citizen
+INC00386,Accident,West End,2026-03-04,19:18,Low,Citizen
+INC00387,Accident,North Zone,2025-09-09,20:31,High,Officer
+INC00388,Theft,Riverside,2026-05-16,23:46,Medium,Officer
+INC00389,Assault,Riverside,2025-05-24,23:46,High,Citizen
+INC00390,Fire_Incident,Midtown,2025-03-02,16:33,High,Camera
+INC00391,Medical_Emergency,Downtown,2025-02-19,14:48,Medium,Citizen
+INC00392,Theft,Midtown,2025-06-04,21:00,Low,Officer
+INC00393,Accident,South Zone,2026-05-10,12:42,Medium,Citizen
+INC00394,Assault,East Side,2025-01-18,23:33,High,Officer
+INC00395,Accident,North Zone,2026-03-17,23:51,Low,Citizen
+INC00396,Theft,Downtown,2025-07-16,16:39,Medium,Camera
+INC00397,Assault,North Zone,2026-01-18,10:25,High,Officer
+INC00398,Theft,Industrial Belt,2025-03-24,23:41,Low,Citizen
+INC00399,Accident,South Zone,2025-02-27,18:40,Low,Camera
+INC00400,Medical_Emergency,Downtown,2025-12-06,23:36,Medium,Dispatch
+INC00401,Theft,Midtown,2026-05-02,11:17,Low,Dispatch
+INC00402,Theft,Riverside,2025-02-03,16:11,Medium,Citizen
+INC00403,Theft,North Zone,2026-02-12,19:59,Low,Citizen
+INC00404,Accident,West End,2026-02-03,19:43,High,Citizen
+INC00405,Theft,Riverside,2025-03-22,16:32,Medium,Citizen
+INC00406,Medical_Emergency,South Zone,2025-12-15,22:38,High,Dispatch
+INC00407,Accident,South Zone,2026-04-07,13:31,Low,Citizen
+INC00408,Assault,Industrial Belt,2026-01-25,18:05,High,Camera
+INC00409,Theft,Riverside,2025-06-07,19:24,Low,Camera
+INC00410,Theft,South Zone,2025-01-06,21:19,Medium,Citizen
+INC00411,Theft,North Zone,2025-07-11,22:27,Medium,Officer
+INC00412,Theft,East Side,2025-04-02,13:22,Low,Officer
+INC00413,Medical_Emergency,Midtown,2025-01-13,11:18,High,Citizen
+INC00414,Medical_Emergency,Downtown,2025-09-06,23:36,Medium,Camera
+INC00415,Theft,Downtown,2025-10-02,20:31,Low,Citizen
+INC00416,Assault,South Zone,2026-05-11,15:50,Medium,Citizen
+INC00417,Accident,Industrial Belt,2026-05-23,23:38,High,Citizen
+INC00418,Theft,Downtown,2026-02-10,19:21,Medium,Camera
+INC00419,Assault,South Zone,2025-05-20,23:19,High,Officer
+INC00420,Assault,Riverside,2025-07-01,19:25,High,Citizen
+INC00421,Assault,Riverside,2025-09-06,23:20,High,Citizen
+INC00422,Assault,Midtown,2025-07-24,23:37,Medium,Camera
+INC00423,Fire_Incident,West End,2026-04-18,17:45,High,Citizen
+INC00424,Accident,North Zone,2026-02-23,23:43,Medium,Citizen
+INC00425,Theft,North Zone,2025-06-07,22:45,Medium,Camera
+INC00426,Fire_Incident,Downtown,2026-05-06,23:37,High,Officer
+INC00427,Medical_Emergency,Industrial Belt,2026-03-05,14:34,Medium,Camera
+INC00428,Medical_Emergency,South Zone,2025-03-29,22:06,Medium,Officer
+INC00429,Accident,South Zone,2025-02-15,23:36,High,Camera
+INC00430,Accident,South Zone,2026-03-17,10:06,Low,Citizen
+INC00431,Accident,North Zone,2025-08-15,13:28,Medium,Citizen
+INC00432,Accident,Midtown,2026-05-28,08:09,Medium,Dispatch
+INC00433,Theft,East Side,2025-03-29,17:07,Low,Citizen
+INC00434,Medical_Emergency,South Zone,2026-06-18,22:30,High,Officer
+INC00435,Accident,South Zone,2025-11-23,23:04,Medium,Citizen
+INC00436,Theft,Riverside,2025-12-18,19:41,Low,Camera
+INC00437,Fire_Incident,Downtown,2025-09-07,23:33,High,Officer
+INC00438,Assault,South Zone,2026-04-19,12:14,High,Officer
+INC00439,Accident,Downtown,2026-02-10,10:01,High,Officer
+INC00440,Accident,North Zone,2026-02-03,18:00,High,Citizen
+INC00441,Accident,North Zone,2025-03-06,20:36,Low,Camera
+INC00442,Assault,East Side,2025-07-21,18:29,Medium,Citizen
+INC00443,Accident,Midtown,2025-11-17,08:38,Medium,Officer
+INC00444,Assault,West End,2026-04-14,18:39,Medium,Camera
+INC00445,Theft,Riverside,2025-03-28,12:43,Low,Citizen
+INC00446,Theft,North Zone,2026-01-18,22:44,Low,Officer
+INC00447,Theft,South Zone,2026-01-28,20:27,Low,Officer
+INC00448,Medical_Emergency,East Side,2025-06-27,14:35,Medium,Officer
+INC00449,Assault,Downtown,2026-04-07,16:39,Medium,Dispatch
+INC00450,Assault,Industrial Belt,2025-07-19,13:52,High,Dispatch
+INC00451,Assault,East Side,2026-05-19,18:26,High,Officer
+INC00452,Theft,Downtown,2025-08-14,23:18,Low,Citizen
+INC00453,Theft,East Side,2026-04-14,14:36,Medium,Officer
+INC00454,Theft,Downtown,2026-01-11,21:34,Low,Camera
+INC00455,Theft,South Zone,2026-03-12,16:06,Low,Citizen
+INC00456,Assault,Industrial Belt,2025-12-23,15:55,Medium,Citizen
+INC00457,Medical_Emergency,Industrial Belt,2025-08-31,18:13,High,Dispatch
+INC00458,Assault,West End,2025-05-23,13:50,Medium,Camera
+INC00459,Accident,Midtown,2026-06-30,16:17,High,Officer
+INC00460,Accident,South Zone,2025-10-24,13:36,Medium,Dispatch
+INC00461,Medical_Emergency,East Side,2025-04-08,23:08,High,Dispatch
+INC00462,Medical_Emergency,Industrial Belt,2025-05-10,19:44,Medium,Citizen
+INC00463,Medical_Emergency,Riverside,2026-02-07,15:31,Medium,Officer
+INC00464,Assault,North Zone,2026-04-08,20:04,Medium,Citizen
+INC00465,Accident,Riverside,2026-01-13,18:29,Medium,Citizen
+INC00466,Medical_Emergency,Downtown,2025-04-06,17:46,High,Officer
+INC00467,Medical_Emergency,Riverside,2026-02-12,22:13,High,Camera
+INC00468,Assault,East Side,2025-10-18,22:21,Medium,Officer
+INC00469,Assault,East Side,2025-02-19,16:02,Medium,Officer
+INC00470,Theft,Midtown,2025-06-11,16:28,Medium,Citizen
+INC00471,Theft,Industrial Belt,2025-05-16,17:56,Medium,Citizen
+INC00472,Theft,Industrial Belt,2026-01-05,07:16,Low,Citizen
+INC00473,Theft,Midtown,2026-02-10,11:40,Medium,Camera
+INC00474,Assault,Riverside,2025-04-04,23:45,Medium,Citizen
+INC00475,Theft,East Side,2025-08-20,23:33,Medium,Citizen
+INC00476,Medical_Emergency,Riverside,2026-03-09,17:44,Medium,Officer
+INC00477,Theft,North Zone,2025-04-15,21:06,Medium,Citizen
+INC00478,Assault,North Zone,2025-05-17,20:41,Medium,Citizen
+INC00479,Accident,West End,2025-06-18,23:28,Medium,Camera
+INC00480,Theft,West End,2026-02-26,23:39,Medium,Dispatch
+INC00481,Theft,Downtown,2025-05-07,18:37,Medium,Citizen
+INC00482,Medical_Emergency,South Zone,2025-09-11,14:17,Medium,Citizen
+INC00483,Accident,West End,2025-10-19,10:49,High,Citizen
+INC00484,Medical_Emergency,Midtown,2025-07-30,20:33,Medium,Camera
+INC00485,Theft,North Zone,2025-09-03,15:31,Medium,Citizen
+INC00486,Accident,East Side,2026-06-25,11:56,Low,Dispatch
+INC00487,Theft,Industrial Belt,2026-03-07,15:23,Low,Camera
+INC00488,Medical_Emergency,Industrial Belt,2025-01-18,13:37,Medium,Citizen
+INC00489,Fire_Incident,North Zone,2026-02-12,23:32,High,Officer
+INC00490,Assault,East Side,2026-02-16,23:05,Medium,Citizen
+INC00491,Accident,South Zone,2025-07-28,18:51,Low,Officer
+INC00492,Accident,South Zone,2025-03-09,23:19,High,Citizen
+INC00493,Theft,Industrial Belt,2025-09-08,19:05,Medium,Citizen
+INC00494,Theft,West End,2025-06-29,14:07,Low,Camera
+INC00495,Theft,Riverside,2025-12-22,23:33,Medium,Citizen
+INC00496,Medical_Emergency,Downtown,2025-10-03,21:46,Medium,Camera
+INC00497,Medical_Emergency,Downtown,2025-10-06,13:33,Medium,Citizen
+INC00498,Accident,Industrial Belt,2026-05-24,18:29,High,Citizen
+INC00499,Accident,East Side,2026-01-12,14:10,Medium,Camera
+INC00500,Accident,Midtown,2025-04-29,12:14,High,Officer
+INC00501,Medical_Emergency,Downtown,2025-09-08,23:02,High,Citizen
+INC00502,Theft,Midtown,2025-02-06,23:35,Medium,Citizen
+INC00503,Medical_Emergency,North Zone,2025-11-24,12:17,Medium,Officer
+INC00504,Accident,Downtown,2025-02-23,21:11,Low,Camera
+INC00505,Fire_Incident,Industrial Belt,2025-03-12,15:56,High,Dispatch
+INC00506,Assault,Midtown,2025-03-30,16:35,High,Citizen
+INC00507,Accident,North Zone,2025-11-08,16:47,High,Citizen
+INC00508,Fire_Incident,South Zone,2025-07-20,14:46,High,Citizen
+INC00509,Theft,Industrial Belt,2025-12-21,19:40,Low,Dispatch
+INC00510,Accident,Downtown,2025-11-11,14:06,Low,Officer
+INC00511,Assault,North Zone,2025-03-03,20:09,High,Citizen
+INC00512,Medical_Emergency,Midtown,2026-06-17,18:26,High,Citizen
+INC00513,Accident,Riverside,2026-06-02,17:08,High,Camera
+INC00514,Accident,Downtown,2026-03-22,14:42,Low,Citizen
+INC00515,Assault,North Zone,2026-02-07,16:44,High,Citizen
+INC00516,Theft,North Zone,2025-07-27,22:08,Low,Citizen
+INC00517,Assault,Downtown,2026-02-21,21:07,High,Dispatch
+INC00518,Theft,North Zone,2025-09-29,14:54,Low,Citizen
+INC00519,Theft,Midtown,2025-02-11,19:13,Medium,Citizen
+INC00520,Fire_Incident,Riverside,2026-02-10,22:32,High,Camera
+INC00521,Fire_Incident,North Zone,2025-02-01,10:25,High,Officer
+INC00522,Theft,West End,2025-04-15,21:51,Low,Citizen
+INC00523,Medical_Emergency,Downtown,2025-08-16,15:08,Medium,Camera
+INC00524,Accident,South Zone,2025-03-28,21:37,High,Citizen
+INC00525,Theft,Midtown,2025-03-08,15:12,Medium,Camera
+INC00526,Medical_Emergency,Downtown,2025-12-06,09:07,Medium,Dispatch
+INC00527,Fire_Incident,Downtown,2026-03-20,10:52,High,Officer
+INC00528,Assault,South Zone,2025-12-29,19:13,Medium,Citizen
+INC00529,Theft,East Side,2025-09-09,20:41,Medium,Officer
+INC00530,Assault,Midtown,2025-03-31,14:17,High,Citizen
+INC00531,Medical_Emergency,North Zone,2026-06-23,22:15,Medium,Dispatch
+INC00532,Assault,Midtown,2026-05-12,10:22,High,Citizen
+INC00533,Assault,Downtown,2025-08-13,18:01,High,Citizen
+INC00534,Accident,Industrial Belt,2025-08-27,12:10,Low,Citizen
+INC00535,Accident,North Zone,2025-02-27,15:48,Low,Officer
+INC00536,Assault,Industrial Belt,2025-06-27,19:11,Medium,Officer
+INC00537,Accident,Midtown,2025-01-29,14:45,High,Citizen
+INC00538,Theft,West End,2025-07-12,17:53,Medium,Officer
+INC00539,Theft,Downtown,2025-02-27,23:14,Low,Citizen
+INC00540,Assault,East Side,2025-07-26,16:51,Medium,Citizen
+INC00541,Medical_Emergency,Downtown,2025-11-28,23:03,Medium,Citizen
+INC00542,Theft,Riverside,2025-04-24,13:54,Medium,Dispatch
+INC00543,Fire_Incident,South Zone,2026-02-10,21:37,High,Citizen
+INC00544,Fire_Incident,South Zone,2026-03-24,23:50,High,Officer
+INC00545,Fire_Incident,Downtown,2026-01-01,06:14,High,Citizen
+INC00546,Theft,Riverside,2025-07-01,15:46,Low,Dispatch
+INC00547,Assault,Industrial Belt,2025-02-03,21:11,High,Dispatch
+INC00548,Theft,Industrial Belt,2025-04-17,17:59,Medium,Citizen
+INC00549,Theft,Riverside,2025-11-24,20:10,Low,Camera
+INC00550,Accident,Riverside,2025-12-10,15:28,Low,Citizen
+INC00551,Theft,North Zone,2025-09-20,19:50,Low,Camera
+INC00552,Assault,Downtown,2026-03-06,18:10,High,Officer
+INC00553,Accident,South Zone,2025-04-14,23:53,Medium,Camera
+INC00554,Accident,West End,2025-08-19,20:10,Medium,Citizen
+INC00555,Theft,Midtown,2025-11-23,20:16,Low,Citizen
+INC00556,Assault,Downtown,2025-03-18,16:35,Medium,Citizen
+INC00557,Medical_Emergency,Industrial Belt,2025-02-01,16:27,Medium,Officer
+INC00558,Theft,South Zone,2025-12-06,16:13,Low,Citizen
+INC00559,Fire_Incident,West End,2025-09-29,20:42,High,Citizen
+INC00560,Assault,Downtown,2026-05-18,16:09,Medium,Citizen
+INC00561,Theft,South Zone,2026-05-07,20:12,Low,Citizen
+INC00562,Theft,Downtown,2025-03-25,23:30,Low,Citizen
+INC00563,Assault,South Zone,2025-09-29,23:05,High,Citizen
+INC00564,Assault,Midtown,2026-04-02,17:02,High,Citizen
+INC00565,Medical_Emergency,North Zone,2025-03-05,23:09,Medium,Citizen
+INC00566,Accident,South Zone,2025-08-21,16:35,Low,Camera
+INC00567,Assault,Midtown,2026-05-02,08:36,Medium,Officer
+INC00568,Medical_Emergency,Downtown,2025-02-05,13:32,Medium,Citizen
+INC00569,Theft,Riverside,2025-06-21,09:13,Low,Citizen
+INC00570,Fire_Incident,South Zone,2026-03-22,17:12,High,Camera
+INC00571,Medical_Emergency,North Zone,2025-03-10,19:05,High,Officer
+INC00572,Medical_Emergency,West End,2026-06-17,23:29,Medium,Camera
+INC00573,Accident,West End,2026-03-06,20:07,Medium,Citizen
+INC00574,Accident,West End,2025-04-13,17:59,Low,Officer
+INC00575,Theft,Downtown,2025-12-19,23:56,Medium,Citizen
+INC00576,Accident,West End,2026-04-30,07:02,Low,Citizen
+INC00577,Accident,Downtown,2026-02-16,20:02,Medium,Dispatch
+INC00578,Theft,South Zone,2026-05-02,22:58,Medium,Dispatch
+INC00579,Medical_Emergency,Downtown,2025-11-07,11:19,High,Camera
+INC00580,Accident,Midtown,2025-08-22,23:08,Medium,Dispatch
+INC00581,Medical_Emergency,East Side,2025-10-03,20:46,High,Officer
+INC00582,Assault,Downtown,2026-02-21,16:47,High,Camera
+INC00583,Medical_Emergency,Midtown,2026-06-12,22:50,Medium,Citizen
+INC00584,Assault,Riverside,2026-06-21,23:56,Medium,Citizen
+INC00585,Theft,Midtown,2025-03-01,19:15,Low,Citizen
+INC00586,Accident,Midtown,2025-10-08,20:23,Medium,Officer
+INC00587,Theft,West End,2025-02-01,16:15,Medium,Officer
+INC00588,Fire_Incident,East Side,2026-05-01,14:37,High,Citizen
+INC00589,Theft,Midtown,2025-04-03,23:18,Low,Citizen
+INC00590,Accident,Downtown,2025-08-08,14:54,Low,Officer
+INC00591,Theft,Riverside,2026-02-24,19:32,Low,Dispatch
+INC00592,Accident,Industrial Belt,2026-05-01,16:58,Low,Officer
+INC00593,Theft,West End,2025-09-16,21:38,Medium,Camera
+INC00594,Theft,Riverside,2026-01-21,20:54,Medium,Citizen
+INC00595,Theft,North Zone,2026-06-18,23:52,Medium,Officer
+INC00596,Fire_Incident,Downtown,2026-01-19,16:35,High,Citizen
+INC00597,Theft,Downtown,2025-10-11,17:40,Medium,Dispatch
+INC00598,Accident,North Zone,2025-11-02,14:12,Low,Officer
+INC00599,Theft,North Zone,2026-02-18,16:42,Medium,Camera
+INC00600,Accident,Riverside,2025-10-30,20:16,Medium,Citizen
+INC00601,Accident,Riverside,2025-07-14,22:21,High,Camera
+INC00602,Accident,Riverside,2026-05-03,14:58,High,Citizen
+INC00603,Theft,North Zone,2025-07-05,23:18,Low,Officer
+INC00604,Accident,Riverside,2025-07-07,23:43,Medium,Officer
+INC00605,Theft,North Zone,2025-11-11,21:26,Medium,Citizen
+INC00606,Assault,West End,2025-05-01,23:30,Medium,Dispatch
+INC00607,Fire_Incident,West End,2025-03-14,15:30,High,Officer
+INC00608,Assault,Midtown,2025-11-02,12:26,Medium,Dispatch
+INC00609,Fire_Incident,Downtown,2025-12-17,10:26,High,Citizen
+INC00610,Theft,Midtown,2025-03-24,23:31,Medium,Officer
+INC00611,Accident,Downtown,2025-01-05,22:28,Medium,Citizen
+INC00612,Accident,Midtown,2025-06-12,18:31,Low,Citizen
+INC00613,Assault,South Zone,2026-03-16,20:30,High,Citizen
+INC00614,Accident,East Side,2025-01-15,13:57,Medium,Camera
+INC00615,Theft,East Side,2025-01-05,23:40,Low,Citizen
+INC00616,Assault,Midtown,2025-04-16,19:24,High,Citizen
+INC00617,Theft,Midtown,2025-10-25,19:29,Medium,Citizen
+INC00618,Theft,Riverside,2026-05-17,22:22,Low,Citizen
+INC00619,Medical_Emergency,Midtown,2025-01-20,21:14,Medium,Camera
+INC00620,Accident,Downtown,2026-06-01,20:10,Low,Citizen
+INC00621,Theft,West End,2025-09-19,15:49,Low,Officer
+INC00622,Theft,Downtown,2025-01-21,21:03,Low,Citizen
+INC00623,Accident,South Zone,2026-05-01,23:44,Low,Citizen
+INC00624,Theft,Riverside,2026-03-07,23:42,Low,Officer
+INC00625,Accident,North Zone,2025-05-21,23:26,Low,Officer
+INC00626,Theft,West End,2025-04-19,16:31,Low,Officer
+INC00627,Medical_Emergency,Midtown,2025-07-26,14:22,High,Citizen
+INC00628,Assault,Downtown,2025-08-01,18:44,High,Citizen
+INC00629,Accident,Downtown,2025-04-24,19:53,High,Officer
+INC00630,Theft,Downtown,2026-06-08,23:04,Low,Dispatch
+INC00631,Assault,West End,2025-10-31,10:16,High,Citizen
+INC00632,Medical_Emergency,Midtown,2025-10-25,23:23,High,Citizen
+INC00633,Medical_Emergency,Downtown,2025-02-16,18:00,Medium,Officer
+INC00634,Assault,Downtown,2026-03-25,16:39,High,Dispatch
+INC00635,Medical_Emergency,Downtown,2025-07-07,13:07,High,Citizen
+INC00636,Medical_Emergency,East Side,2026-05-05,10:51,High,Officer
+INC00637,Theft,Midtown,2025-03-02,23:54,Low,Citizen
+INC00638,Assault,Midtown,2026-03-25,19:11,High,Camera
+INC00639,Medical_Emergency,West End,2025-05-14,12:30,High,Citizen
+INC00640,Theft,South Zone,2025-09-25,12:41,Medium,Citizen
+INC00641,Accident,Midtown,2025-08-18,17:42,Medium,Officer
+INC00642,Accident,Riverside,2026-03-20,23:42,High,Citizen
+INC00643,Accident,South Zone,2026-01-30,17:09,High,Dispatch
+INC00644,Theft,West End,2025-06-10,11:32,Medium,Dispatch
+INC00645,Theft,Midtown,2026-05-19,17:20,Low,Citizen
+INC00646,Accident,North Zone,2026-01-23,17:25,Low,Citizen
+INC00647,Accident,East Side,2025-04-01,05:54,Medium,Citizen
+INC00648,Assault,Downtown,2025-01-19,18:06,High,Citizen
+INC00649,Theft,West End,2025-04-04,17:50,Medium,Dispatch
+INC00650,Accident,West End,2026-04-13,22:21,Medium,Camera
+INC00651,Medical_Emergency,Midtown,2025-12-06,23:35,High,Camera
+INC00652,Assault,South Zone,2025-04-10,23:48,Medium,Citizen
+INC00653,Accident,South Zone,2025-10-26,17:35,High,Citizen
+INC00654,Medical_Emergency,Downtown,2026-05-20,13:08,High,Citizen
+INC00655,Theft,West End,2026-02-07,23:13,Medium,Camera
+INC00656,Assault,Downtown,2026-03-01,19:02,Medium,Camera
+INC00657,Accident,East Side,2026-06-01,19:08,Medium,Citizen
+INC00658,Accident,Riverside,2026-03-20,18:53,High,Officer
+INC00659,Fire_Incident,East Side,2025-07-01,19:44,High,Camera
+INC00660,Assault,Downtown,2025-11-26,18:32,High,Citizen
+INC00661,Accident,West End,2025-09-12,16:17,Medium,Dispatch
+INC00662,Assault,Industrial Belt,2025-05-17,16:08,High,Officer
+INC00663,Accident,Midtown,2025-11-18,18:45,High,Dispatch
+INC00664,Theft,West End,2025-10-25,16:43,Medium,Dispatch
+INC00665,Accident,Downtown,2025-07-02,15:32,High,Camera
+INC00666,Theft,South Zone,2025-12-27,19:35,Medium,Officer
+INC00667,Accident,Industrial Belt,2025-10-20,17:56,Medium,Camera
+INC00668,Theft,East Side,2025-05-29,23:03,Low,Citizen
+INC00669,Theft,Riverside,2025-10-21,05:43,Medium,Citizen
+INC00670,Medical_Emergency,Downtown,2025-07-28,23:48,Medium,Citizen
+INC00671,Accident,East Side,2025-08-18,23:47,High,Officer
+INC00672,Medical_Emergency,North Zone,2025-10-22,08:44,Medium,Dispatch
+INC00673,Fire_Incident,South Zone,2025-11-17,17:35,High,Citizen
+INC00674,Accident,North Zone,2026-03-30,17:53,Low,Dispatch
+INC00675,Accident,Riverside,2025-07-21,11:49,High,Dispatch
+INC00676,Theft,North Zone,2025-03-18,15:11,Low,Camera
+INC00677,Theft,Downtown,2025-10-13,13:35,Medium,Citizen
+INC00678,Theft,West End,2025-12-05,23:29,Low,Citizen
+INC00679,Accident,Industrial Belt,2025-11-05,23:31,High,Officer
+INC00680,Accident,Downtown,2026-06-23,23:14,Low,Officer
+INC00681,Theft,Midtown,2026-02-18,22:05,Medium,Citizen
+INC00682,Assault,North Zone,2026-01-05,13:18,Medium,Dispatch
+INC00683,Assault,West End,2025-01-10,16:07,High,Citizen
+INC00684,Accident,Midtown,2025-09-07,21:02,High,Dispatch
+INC00685,Medical_Emergency,South Zone,2025-04-27,12:24,High,Officer
+INC00686,Medical_Emergency,North Zone,2026-01-19,22:32,High,Officer
+INC00687,Accident,North Zone,2025-11-25,17:32,Low,Dispatch
+INC00688,Fire_Incident,Downtown,2025-01-08,17:40,High,Citizen
+INC00689,Theft,West End,2026-03-11,22:53,Low,Citizen
+INC00690,Medical_Emergency,Midtown,2026-03-22,21:41,Medium,Camera
+INC00691,Assault,Downtown,2025-12-06,17:02,Medium,Citizen
+INC00692,Theft,Downtown,2025-03-14,23:36,Low,Dispatch
+INC00693,Assault,South Zone,2026-02-19,13:27,High,Citizen
+INC00694,Accident,Riverside,2025-03-06,22:48,High,Officer
+INC00695,Theft,Riverside,2026-05-30,21:06,Medium,Camera
+INC00696,Theft,North Zone,2026-03-25,17:24,Medium,Camera
+INC00697,Theft,Downtown,2025-08-14,20:08,Medium,Camera
+INC00698,Theft,Midtown,2025-05-28,12:19,Medium,Dispatch
+INC00699,Medical_Emergency,Downtown,2025-05-25,23:07,Medium,Citizen
+INC00700,Accident,West End,2025-03-29,18:19,Low,Camera
+INC00701,Assault,Midtown,2026-02-27,16:57,Medium,Citizen
+INC00702,Medical_Emergency,North Zone,2025-07-18,23:07,Medium,Camera
+INC00703,Theft,West End,2026-04-18,15:41,Low,Citizen
+INC00704,Theft,Downtown,2026-05-14,11:21,Medium,Citizen
+INC00705,Theft,West End,2025-03-13,11:57,Low,Citizen
+INC00706,Accident,East Side,2025-11-10,22:44,High,Citizen
+INC00707,Medical_Emergency,West End,2026-03-15,12:10,Medium,Citizen
+INC00708,Accident,Midtown,2026-03-23,23:17,Medium,Citizen
+INC00709,Medical_Emergency,Riverside,2026-04-19,08:28,High,Camera
+INC00710,Theft,East Side,2025-03-25,23:53,Medium,Dispatch
+INC00711,Accident,Downtown,2025-09-27,20:46,High,Citizen
+INC00712,Theft,Downtown,2026-06-04,18:40,Low,Camera
+INC00713,Accident,West End,2025-08-06,16:58,Low,Officer
+INC00714,Fire_Incident,West End,2026-04-29,20:41,High,Citizen
+INC00715,Medical_Emergency,North Zone,2025-10-25,18:08,High,Officer
+INC00716,Assault,Downtown,2025-01-11,23:42,Medium,Camera
+INC00717,Accident,Midtown,2025-06-19,19:48,High,Citizen
+INC00718,Accident,Downtown,2025-05-30,19:47,High,Officer
+INC00719,Theft,South Zone,2026-05-15,17:14,Low,Citizen
+INC00720,Accident,North Zone,2026-06-15,18:58,Medium,Citizen
+INC00721,Medical_Emergency,Midtown,2025-02-10,20:41,High,Citizen
+INC00722,Accident,Industrial Belt,2025-10-08,10:53,High,Citizen
+INC00723,Theft,West End,2026-01-23,12:23,Low,Officer
+INC00724,Medical_Emergency,South Zone,2026-06-13,22:25,High,Camera
+INC00725,Medical_Emergency,South Zone,2025-01-07,19:32,Medium,Citizen
+INC00726,Accident,North Zone,2025-10-15,18:13,Low,Citizen
+INC00727,Accident,South Zone,2025-05-02,19:42,Low,Citizen
+INC00728,Theft,South Zone,2026-05-06,20:30,Low,Officer
+INC00729,Assault,West End,2025-09-07,16:02,Medium,Officer
+INC00730,Accident,Downtown,2025-02-10,15:57,High,Citizen
+INC00731,Fire_Incident,Downtown,2026-06-14,19:25,High,Dispatch
+INC00732,Medical_Emergency,Riverside,2025-03-29,14:13,High,Officer
+INC00733,Assault,East Side,2025-08-13,21:53,High,Officer
+INC00734,Medical_Emergency,Midtown,2025-07-06,10:39,High,Citizen
+INC00735,Fire_Incident,Riverside,2025-03-12,23:14,High,Citizen
+INC00736,Theft,Downtown,2026-06-01,21:43,Medium,Camera
+INC00737,Theft,West End,2025-02-09,20:56,Low,Citizen
+INC00738,Medical_Emergency,West End,2025-01-02,23:57,High,Officer
+INC00739,Theft,South Zone,2026-06-27,23:27,Low,Dispatch
+INC00740,Accident,East Side,2025-12-25,23:37,High,Dispatch
+INC00741,Accident,Midtown,2026-03-12,09:08,Medium,Officer
+INC00742,Medical_Emergency,North Zone,2025-10-18,12:38,High,Citizen
+INC00743,Accident,Downtown,2025-01-08,15:36,High,Citizen
+INC00744,Accident,Downtown,2025-11-20,19:26,Medium,Citizen
+INC00745,Accident,South Zone,2025-09-25,21:54,High,Citizen
+INC00746,Theft,South Zone,2026-02-11,15:48,Low,Citizen
+INC00747,Assault,Midtown,2026-01-15,19:35,High,Citizen
+INC00748,Assault,North Zone,2026-02-12,15:47,Medium,Dispatch
+INC00749,Accident,West End,2026-04-03,15:50,High,Dispatch
+INC00750,Accident,Downtown,2025-12-13,11:51,High,Officer
+INC00751,Theft,Riverside,2026-02-03,14:40,Low,Camera
+INC00752,Assault,Midtown,2026-03-22,12:05,Medium,Citizen
+INC00753,Accident,South Zone,2026-01-29,14:59,Medium,Officer
+INC00754,Accident,East Side,2025-02-28,23:49,Low,Officer
+INC00755,Theft,South Zone,2026-06-15,14:18,Low,Citizen
+INC00756,Accident,West End,2025-08-26,23:39,Low,Camera
+INC00757,Accident,South Zone,2025-06-11,21:05,Medium,Camera
+INC00758,Assault,South Zone,2025-07-25,19:33,Medium,Camera
+INC00759,Theft,Downtown,2025-10-19,14:46,Medium,Citizen
+INC00760,Theft,Midtown,2025-07-19,22:29,Medium,Officer
+INC00761,Assault,North Zone,2025-04-20,16:35,Medium,Officer
+INC00762,Theft,South Zone,2026-06-10,19:16,Medium,Camera
+INC00763,Accident,Industrial Belt,2025-09-07,23:48,Medium,Dispatch
+INC00764,Assault,East Side,2025-01-29,18:30,Medium,Citizen
+INC00765,Medical_Emergency,South Zone,2025-08-14,23:43,Medium,Camera
+INC00766,Assault,South Zone,2025-01-10,15:44,High,Citizen
+INC00767,Accident,Downtown,2025-12-17,18:04,High,Dispatch
+INC00768,Assault,East Side,2025-10-03,23:11,Medium,Officer
+INC00769,Accident,North Zone,2025-09-29,15:13,Low,Citizen
+INC00770,Accident,North Zone,2025-06-09,23:49,Low,Citizen
+INC00771,Fire_Incident,Downtown,2026-05-20,22:39,High,Camera
+INC00772,Theft,West End,2026-05-09,16:23,Medium,Officer
+INC00773,Medical_Emergency,Industrial Belt,2025-10-09,22:31,Medium,Dispatch
+INC00774,Theft,Midtown,2025-08-16,23:48,Low,Citizen
+INC00775,Assault,Midtown,2025-02-03,22:32,High,Citizen
+INC00776,Theft,Riverside,2025-05-04,11:44,Medium,Citizen
+INC00777,Accident,Downtown,2026-01-24,15:37,Low,Citizen
+INC00778,Theft,West End,2025-09-27,17:15,Medium,Officer
+INC00779,Assault,West End,2026-05-26,18:27,Medium,Citizen
+INC00780,Assault,Riverside,2026-02-15,22:17,High,Citizen
+INC00781,Accident,Downtown,2025-08-23,19:52,Low,Camera
+INC00782,Accident,Midtown,2026-01-26,12:12,Low,Camera
+INC00783,Assault,Riverside,2025-01-10,20:11,High,Officer
+INC00784,Medical_Emergency,Industrial Belt,2026-06-14,22:34,High,Camera
+INC00785,Accident,North Zone,2025-02-18,21:25,Low,Camera
+INC00786,Medical_Emergency,Downtown,2026-05-03,23:53,Medium,Citizen
+INC00787,Assault,South Zone,2025-09-21,23:22,Medium,Citizen
+INC00788,Accident,South Zone,2025-07-23,21:36,High,Officer
+INC00789,Fire_Incident,East Side,2025-10-19,18:22,High,Camera
+INC00790,Accident,East Side,2025-03-22,10:24,High,Citizen
+INC00791,Theft,West End,2025-06-21,21:40,Medium,Citizen
+INC00792,Assault,West End,2025-03-15,20:05,Medium,Citizen
+INC00793,Accident,South Zone,2025-10-01,20:38,High,Citizen
+INC00794,Medical_Emergency,Midtown,2026-01-07,12:47,High,Citizen
+INC00795,Theft,Downtown,2025-08-29,13:42,Medium,Dispatch
+INC00796,Theft,Riverside,2025-06-20,23:25,Low,Citizen
+INC00797,Assault,Industrial Belt,2025-02-25,18:01,High,Officer
+INC00798,Theft,Industrial Belt,2025-06-09,22:05,Medium,Citizen
+INC00799,Theft,North Zone,2025-05-10,19:08,Low,Citizen
+INC00800,Medical_Emergency,Riverside,2025-11-30,19:55,High,Officer
+INC00801,Fire_Incident,Midtown,2026-04-01,23:08,High,Officer
+INC00802,Accident,East Side,2026-03-22,16:33,High,Officer
+INC00803,Assault,South Zone,2025-08-21,19:51,Medium,Citizen
+INC00804,Theft,South Zone,2025-11-07,16:00,Low,Officer
+INC00805,Theft,Riverside,2025-10-21,16:30,Low,Camera
+INC00806,Accident,East Side,2025-11-03,17:00,Medium,Camera
+INC00807,Medical_Emergency,West End,2026-01-18,20:12,High,Dispatch
+INC00808,Theft,South Zone,2026-02-04,16:53,Medium,Citizen
+INC00809,Accident,Downtown,2026-06-14,23:48,High,Camera
+INC00810,Theft,Riverside,2026-06-29,14:51,Medium,Citizen
+INC00811,Theft,Midtown,2025-10-24,18:07,Medium,Officer
+INC00812,Accident,North Zone,2025-07-12,16:20,Low,Citizen
+INC00813,Theft,Industrial Belt,2025-04-15,23:18,Medium,Citizen
+INC00814,Theft,South Zone,2025-04-03,19:09,Low,Officer
+INC00815,Assault,South Zone,2026-05-26,23:23,High,Camera
+INC00816,Theft,Downtown,2025-05-30,11:03,Medium,Camera
+INC00817,Assault,Downtown,2025-07-16,20:57,High,Camera
+INC00818,Theft,Midtown,2025-09-12,23:24,Medium,Citizen
+INC00819,Theft,Industrial Belt,2025-04-07,19:33,Low,Officer
+INC00820,Assault,Riverside,2025-11-27,23:10,Medium,Camera
+INC00821,Theft,West End,2026-05-08,16:40,Medium,Citizen
+INC00822,Medical_Emergency,Midtown,2025-08-12,23:07,Medium,Officer
+INC00823,Theft,South Zone,2025-10-10,23:37,Low,Citizen
+INC00824,Fire_Incident,North Zone,2026-05-02,17:44,High,Citizen
+INC00825,Theft,Downtown,2025-04-04,16:43,Medium,Dispatch
+INC00826,Accident,Industrial Belt,2025-03-03,23:22,High,Citizen
+INC00827,Theft,East Side,2026-05-15,23:14,Medium,Dispatch
+INC00828,Accident,Midtown,2026-03-26,16:46,Low,Citizen
+INC00829,Accident,South Zone,2025-09-14,16:57,Low,Officer
+INC00830,Theft,South Zone,2026-05-17,17:12,Low,Officer
+INC00831,Assault,South Zone,2025-06-14,12:04,Medium,Citizen
+INC00832,Accident,Midtown,2026-04-10,14:00,High,Officer
+INC00833,Medical_Emergency,Riverside,2026-01-08,13:49,Medium,Citizen
+INC00834,Fire_Incident,Downtown,2026-02-01,15:12,High,Camera
+INC00835,Theft,Downtown,2026-02-24,18:41,Medium,Citizen
+INC00836,Theft,East Side,2025-05-13,20:11,Low,Citizen
+INC00837,Theft,East Side,2026-02-02,23:42,Medium,Officer
+INC00838,Theft,Riverside,2026-01-11,14:14,Low,Citizen
+INC00839,Accident,Midtown,2025-03-23,23:29,High,Citizen
+INC00840,Fire_Incident,West End,2026-03-02,17:52,High,Camera
+INC00841,Accident,Downtown,2026-06-26,18:02,High,Citizen
+INC00842,Fire_Incident,North Zone,2026-06-16,22:06,High,Camera
+INC00843,Theft,East Side,2026-06-23,13:42,Low,Officer
+INC00844,Accident,Industrial Belt,2026-03-02,20:47,Low,Camera
+INC00845,Accident,West End,2026-03-14,19:56,Low,Citizen
+INC00846,Assault,Downtown,2025-12-12,21:42,Medium,Officer
+INC00847,Fire_Incident,West End,2025-11-19,20:35,High,Camera
+INC00848,Accident,South Zone,2025-11-28,23:38,Low,Officer
+INC00849,Accident,North Zone,2025-09-18,15:23,Medium,Citizen
+INC00850,Accident,South Zone,2025-10-19,16:38,Low,Officer
+INC00851,Theft,Industrial Belt,2025-11-04,15:14,Low,Dispatch
+INC00852,Medical_Emergency,Downtown,2025-10-10,16:58,Medium,Citizen
+INC00853,Theft,East Side,2025-09-29,15:23,Low,Citizen
+INC00854,Theft,Midtown,2026-02-14,23:36,Low,Camera
+INC00855,Medical_Emergency,Riverside,2025-06-27,23:31,Medium,Officer
+INC00856,Accident,North Zone,2026-01-26,16:05,Low,Dispatch
+INC00857,Medical_Emergency,South Zone,2026-03-21,14:26,Medium,Dispatch
+INC00858,Accident,North Zone,2025-01-12,21:40,High,Citizen
+INC00859,Theft,North Zone,2025-06-03,16:20,Low,Citizen
+INC00860,Fire_Incident,Riverside,2026-04-02,22:48,High,Citizen
+INC00861,Assault,North Zone,2025-05-16,20:21,Medium,Officer
+INC00862,Accident,Riverside,2025-09-26,11:05,Medium,Officer
+INC00863,Theft,Midtown,2025-05-19,23:30,Low,Officer
+INC00864,Theft,West End,2026-06-21,23:15,Low,Citizen
+INC00865,Assault,Midtown,2025-04-02,15:07,High,Citizen
+INC00866,Assault,South Zone,2025-01-25,17:49,High,Citizen
+INC00867,Medical_Emergency,South Zone,2026-03-29,20:39,Medium,Citizen
+INC00868,Theft,Industrial Belt,2026-01-18,20:09,Low,Citizen
+INC00869,Fire_Incident,Downtown,2025-06-01,22:55,High,Citizen
+INC00870,Theft,Riverside,2026-04-06,23:30,Low,Citizen
+INC00871,Theft,Riverside,2026-06-20,18:48,Medium,Officer
+INC00872,Fire_Incident,West End,2025-01-19,15:24,High,Citizen
+INC00873,Theft,Downtown,2025-10-05,12:03,Medium,Officer
+INC00874,Assault,Downtown,2025-10-05,15:42,High,Dispatch
+INC00875,Medical_Emergency,Downtown,2026-01-31,18:14,High,Officer
+INC00876,Medical_Emergency,Riverside,2026-05-12,23:55,Medium,Citizen
+INC00877,Assault,East Side,2025-01-23,16:02,Medium,Dispatch
+INC00878,Assault,North Zone,2025-06-10,20:01,High,Camera
+INC00879,Theft,South Zone,2026-05-29,18:17,Low,Officer
+INC00880,Medical_Emergency,Midtown,2025-01-31,23:35,High,Citizen
+INC00881,Assault,South Zone,2025-05-21,23:05,High,Officer
+INC00882,Medical_Emergency,Riverside,2025-08-21,16:26,Medium,Officer
+INC00883,Assault,South Zone,2025-12-04,16:28,Medium,Citizen
+INC00884,Accident,Downtown,2025-07-27,23:55,Low,Citizen
+INC00885,Accident,Riverside,2025-05-19,22:27,Low,Officer
+INC00886,Theft,West End,2025-03-11,23:35,Low,Citizen
+INC00887,Theft,Midtown,2025-01-31,21:48,Medium,Dispatch
+INC00888,Assault,South Zone,2026-03-30,17:47,High,Citizen
+INC00889,Theft,Downtown,2025-01-27,21:48,Medium,Officer
+INC00890,Accident,West End,2025-08-25,23:43,Low,Citizen
+INC00891,Assault,Riverside,2026-05-30,23:54,High,Camera
+INC00892,Medical_Emergency,South Zone,2026-05-19,21:30,Medium,Citizen
+INC00893,Assault,North Zone,2025-01-16,23:59,High,Dispatch
+INC00894,Accident,North Zone,2025-07-27,23:48,Low,Citizen
+INC00895,Fire_Incident,Industrial Belt,2026-05-17,23:44,High,Dispatch
+INC00896,Assault,Midtown,2025-02-12,22:38,High,Camera
+INC00897,Fire_Incident,South Zone,2026-06-22,18:41,High,Officer
+INC00898,Medical_Emergency,East Side,2025-02-13,19:56,Medium,Officer
+INC00899,Accident,South Zone,2026-02-01,23:33,High,Dispatch
+INC00900,Assault,Downtown,2025-11-08,14:49,High,Officer
+INC00901,Accident,South Zone,2025-02-25,20:44,High,Dispatch
+INC00902,Accident,East Side,2025-04-03,17:46,High,Citizen
+INC00903,Fire_Incident,Midtown,2025-05-19,19:25,High,Citizen
+INC00904,Assault,Downtown,2025-07-26,23:56,High,Citizen
+INC00905,Accident,South Zone,2025-06-17,19:45,High,Citizen
+INC00906,Assault,Downtown,2026-01-07,19:05,High,Camera
+INC00907,Accident,Industrial Belt,2025-06-13,12:24,High,Citizen
+INC00908,Medical_Emergency,Riverside,2025-06-03,22:10,Medium,Citizen
+INC00909,Assault,Riverside,2025-11-13,22:46,High,Citizen
+INC00910,Medical_Emergency,Downtown,2025-07-27,23:00,High,Citizen
+INC00911,Assault,East Side,2025-01-06,17:38,High,Citizen
+INC00912,Assault,West End,2026-02-24,20:28,Medium,Officer
+INC00913,Medical_Emergency,Downtown,2025-10-12,20:39,Medium,Citizen
+INC00914,Accident,Downtown,2025-02-07,23:09,Low,Officer
+INC00915,Theft,Midtown,2025-03-31,18:03,Low,Citizen
+INC00916,Accident,Downtown,2025-07-01,20:29,High,Officer
+INC00917,Theft,Industrial Belt,2025-11-03,22:20,Medium,Dispatch
+INC00918,Accident,Midtown,2025-03-08,19:18,Medium,Citizen
+INC00919,Theft,Riverside,2026-06-24,16:26,Low,Camera
+INC00920,Theft,West End,2026-06-26,19:05,Medium,Camera
+INC00921,Medical_Emergency,West End,2025-10-22,23:27,High,Citizen
+INC00922,Accident,West End,2025-05-13,13:39,High,Officer
+INC00923,Assault,Riverside,2025-07-04,19:56,Medium,Camera
+INC00924,Theft,Industrial Belt,2025-01-25,15:29,Low,Camera
+INC00925,Accident,North Zone,2026-03-01,23:26,Low,Citizen
+INC00926,Accident,West End,2025-01-12,11:40,Low,Camera
+INC00927,Theft,North Zone,2025-11-04,16:32,Medium,Camera
+INC00928,Assault,Downtown,2026-02-10,20:46,Medium,Camera
+INC00929,Medical_Emergency,North Zone,2026-05-06,23:58,High,Camera
+INC00930,Assault,West End,2026-04-17,18:57,High,Officer
+INC00931,Fire_Incident,Midtown,2025-02-27,16:53,High,Officer
+INC00932,Accident,Riverside,2025-01-20,23:13,High,Camera
+INC00933,Medical_Emergency,Midtown,2025-12-29,11:04,Medium,Citizen
+INC00934,Fire_Incident,Downtown,2025-06-19,08:36,High,Citizen
+INC00935,Medical_Emergency,Downtown,2025-11-12,21:45,High,Camera
+INC00936,Theft,North Zone,2025-09-01,16:23,Medium,Camera
+INC00937,Accident,North Zone,2025-06-29,13:07,Medium,Camera
+INC00938,Medical_Emergency,Midtown,2026-03-31,22:32,Medium,Camera
+INC00939,Theft,Midtown,2025-12-15,20:59,Medium,Camera
+INC00940,Medical_Emergency,East Side,2025-05-27,16:49,Medium,Camera
+INC00941,Accident,Industrial Belt,2025-05-16,12:13,High,Citizen
+INC00942,Medical_Emergency,South Zone,2025-04-29,23:00,High,Dispatch
+INC00943,Accident,Riverside,2025-03-31,22:21,Medium,Dispatch
+INC00944,Accident,Downtown,2025-11-16,18:01,High,Camera
+INC00945,Theft,West End,2025-07-25,23:12,Medium,Citizen
+INC00946,Assault,South Zone,2025-05-01,13:17,Medium,Citizen
+INC00947,Fire_Incident,Downtown,2026-06-11,11:06,High,Officer
+INC00948,Theft,West End,2025-10-18,15:36,Low,Citizen
+INC00949,Medical_Emergency,South Zone,2026-03-31,18:03,Medium,Citizen
+INC00950,Theft,Midtown,2026-01-28,20:03,Low,Citizen
+INC00951,Accident,Downtown,2026-04-02,17:39,Medium,Citizen
+INC00952,Accident,Midtown,2025-03-22,20:59,Medium,Officer
+INC00953,Medical_Emergency,Downtown,2026-04-25,12:06,High,Citizen
+INC00954,Accident,West End,2026-04-27,23:14,Low,Citizen
+INC00955,Theft,Midtown,2026-01-08,18:25,Low,Camera
+INC00956,Medical_Emergency,Riverside,2025-11-29,23:29,High,Citizen
+INC00957,Assault,East Side,2026-04-18,20:54,Medium,Citizen
+INC00958,Accident,South Zone,2026-06-05,21:06,Medium,Camera
+INC00959,Assault,Midtown,2025-03-14,21:50,High,Officer
+INC00960,Assault,South Zone,2025-09-07,21:35,Medium,Dispatch
+INC00961,Assault,South Zone,2026-03-18,22:50,High,Officer
+INC00962,Accident,South Zone,2025-06-27,23:42,High,Citizen
+INC00963,Accident,Industrial Belt,2026-05-14,19:07,High,Officer
+INC00964,Theft,South Zone,2026-04-01,22:11,Medium,Dispatch
+INC00965,Theft,Downtown,2026-01-24,18:20,Medium,Officer
+INC00966,Theft,Downtown,2025-05-23,23:56,Low,Camera
+INC00967,Assault,West End,2025-10-26,15:24,High,Citizen
+INC00968,Assault,Riverside,2025-11-08,23:58,High,Camera
+INC00969,Fire_Incident,Midtown,2025-01-09,18:39,High,Camera
+INC00970,Theft,Midtown,2025-02-24,11:00,Medium,Citizen
+INC00971,Theft,North Zone,2026-03-19,19:44,Medium,Officer
+INC00972,Assault,Riverside,2026-03-22,15:34,Medium,Officer
+INC00973,Theft,East Side,2026-01-29,23:53,Medium,Camera
+INC00974,Fire_Incident,Downtown,2025-05-09,15:08,High,Citizen
+INC00975,Accident,Downtown,2026-05-14,16:42,Medium,Dispatch
+INC00976,Theft,Downtown,2026-03-02,09:55,Medium,Dispatch
+INC00977,Fire_Incident,Riverside,2025-07-04,16:29,High,Officer
+INC00978,Assault,East Side,2025-07-10,06:27,Medium,Officer
+INC00979,Theft,Midtown,2026-05-29,11:17,Medium,Dispatch
+INC00980,Theft,West End,2025-02-08,22:36,Medium,Camera
+INC00981,Assault,Downtown,2025-03-23,22:09,High,Officer
+INC00982,Medical_Emergency,Downtown,2025-04-01,21:15,High,Officer
+INC00983,Accident,Riverside,2025-11-16,14:39,Low,Dispatch
+INC00984,Theft,East Side,2026-04-10,18:32,Medium,Officer
+INC00985,Assault,South Zone,2025-10-29,18:18,Medium,Citizen
+INC00986,Accident,Midtown,2025-09-24,13:03,High,Officer
+INC00987,Theft,Downtown,2025-10-26,23:51,Low,Citizen
+INC00988,Accident,Downtown,2025-10-12,23:16,Low,Officer
+INC00989,Theft,North Zone,2025-04-25,17:38,Low,Dispatch
+INC00990,Accident,Riverside,2026-01-14,19:51,Low,Citizen
+INC00991,Assault,Riverside,2026-06-25,20:55,Medium,Citizen
+INC00992,Theft,Downtown,2025-06-07,08:53,Medium,Camera
+INC00993,Assault,South Zone,2026-03-27,17:46,Medium,Citizen
+INC00994,Assault,Riverside,2025-09-28,15:48,Medium,Citizen
+INC00995,Assault,East Side,2026-05-03,13:47,Medium,Citizen
+INC00996,Assault,Riverside,2025-05-29,17:33,High,Citizen
+INC00997,Assault,Industrial Belt,2025-11-20,23:33,Medium,Citizen
+INC00998,Assault,East Side,2026-03-19,22:39,High,Citizen
+INC00999,Theft,North Zone,2026-02-05,16:29,Low,Camera
+INC01000,Theft,West End,2025-12-12,21:43,Low,Citizen
+INC01001,Theft,Downtown,2025-03-11,23:00,Medium,Citizen
+INC01002,Assault,Downtown,2025-08-13,23:46,High,Citizen
+INC01003,Accident,Downtown,2025-02-28,19:38,High,Dispatch
+INC01004,Accident,North Zone,2025-05-05,15:45,Low,Citizen
+INC01005,Assault,West End,2025-07-09,22:57,Medium,Camera
+INC01006,Assault,North Zone,2025-03-19,20:40,High,Dispatch
+INC01007,Assault,North Zone,2025-11-28,23:16,Medium,Camera
+INC01008,Theft,North Zone,2026-02-02,22:21,Low,Citizen
+INC01009,Theft,Midtown,2025-03-13,23:31,Low,Officer
+INC01010,Assault,Downtown,2025-05-28,16:34,High,Citizen
+INC01011,Medical_Emergency,West End,2025-09-23,23:06,Medium,Citizen
+INC01012,Theft,West End,2026-04-02,19:01,Medium,Citizen
+INC01013,Fire_Incident,West End,2026-02-04,23:17,High,Camera
+INC01014,Accident,Midtown,2026-06-12,15:45,Medium,Officer
+INC01015,Accident,South Zone,2025-03-13,23:34,Low,Citizen
+INC01016,Medical_Emergency,Industrial Belt,2026-05-09,19:07,High,Citizen
+INC01017,Theft,North Zone,2025-04-03,15:23,Medium,Citizen
+INC01018,Accident,East Side,2025-07-27,16:11,High,Citizen
+INC01019,Theft,South Zone,2026-02-04,17:57,Low,Officer
+INC01020,Theft,South Zone,2026-03-25,21:47,Low,Citizen
+INC01021,Accident,North Zone,2025-09-02,21:31,Medium,Citizen
+INC01022,Theft,West End,2026-04-06,16:01,Low,Citizen
+INC01023,Accident,South Zone,2026-02-20,18:07,Low,Camera
+INC01024,Assault,Riverside,2025-06-02,23:47,Medium,Dispatch
+INC01025,Theft,Downtown,2025-01-20,23:30,Low,Citizen
+INC01026,Theft,West End,2025-02-21,21:57,Medium,Camera
+INC01027,Accident,Downtown,2025-03-07,19:52,Low,Citizen
+INC01028,Accident,West End,2025-03-06,19:51,Low,Citizen
+INC01029,Fire_Incident,Midtown,2026-02-16,22:20,High,Dispatch
+INC01030,Theft,West End,2025-08-07,13:48,Low,Officer
+INC01031,Theft,South Zone,2025-05-25,17:48,Medium,Citizen
+INC01032,Theft,South Zone,2025-09-07,10:59,Low,Citizen
+INC01033,Accident,Midtown,2026-01-21,20:49,Low,Citizen
+INC01034,Theft,East Side,2025-07-03,22:59,Low,Camera
+INC01035,Theft,West End,2026-05-03,16:44,Low,Citizen
+INC01036,Accident,West End,2026-02-26,23:15,Low,Officer
+INC01037,Theft,Downtown,2026-05-27,12:39,Low,Officer
+INC01038,Assault,Midtown,2025-01-05,11:35,Medium,Citizen
+INC01039,Fire_Incident,Industrial Belt,2026-01-06,20:55,High,Officer
+INC01040,Theft,West End,2025-02-24,23:12,Low,Camera
+INC01041,Fire_Incident,Riverside,2026-05-01,23:31,High,Citizen
+INC01042,Theft,Midtown,2026-01-08,16:18,Low,Citizen
+INC01043,Medical_Emergency,South Zone,2026-04-10,23:02,Medium,Camera
+INC01044,Theft,Industrial Belt,2025-01-30,18:31,Low,Citizen
+INC01045,Assault,North Zone,2025-11-30,18:26,Medium,Camera
+INC01046,Theft,Midtown,2025-04-23,23:20,Low,Citizen
+INC01047,Medical_Emergency,Riverside,2026-01-20,22:57,Medium,Citizen
+INC01048,Theft,West End,2026-03-23,11:09,Low,Dispatch
+INC01049,Assault,East Side,2025-05-20,23:29,Medium,Officer
+INC01050,Theft,Industrial Belt,2025-05-11,23:02,Low,Citizen
+INC01051,Assault,Downtown,2026-03-05,15:10,High,Citizen
+INC01052,Theft,North Zone,2025-06-24,20:36,Low,Citizen
+INC01053,Assault,Midtown,2025-08-10,21:37,High,Camera
+INC01054,Accident,North Zone,2025-09-10,20:15,Medium,Citizen
+INC01055,Fire_Incident,North Zone,2025-06-02,16:58,High,Citizen
+INC01056,Fire_Incident,Downtown,2026-06-01,15:02,High,Officer
+INC01057,Medical_Emergency,East Side,2025-04-11,18:28,High,Citizen
+INC01058,Theft,West End,2026-02-21,23:13,Low,Citizen
+INC01059,Fire_Incident,North Zone,2025-01-17,21:30,High,Citizen
+INC01060,Accident,East Side,2025-01-25,17:29,Medium,Camera
+INC01061,Assault,Midtown,2026-01-15,22:40,High,Camera
+INC01062,Accident,Downtown,2026-01-30,04:57,High,Citizen
+INC01063,Assault,Downtown,2025-10-04,23:44,Medium,Camera
+INC01064,Medical_Emergency,Downtown,2025-02-26,10:32,High,Dispatch
+INC01065,Assault,Downtown,2025-02-11,17:23,High,Citizen
+INC01066,Theft,West End,2025-07-29,13:08,Medium,Citizen
+INC01067,Assault,Downtown,2025-08-03,12:48,Medium,Citizen
+INC01068,Accident,Midtown,2026-03-10,23:17,Low,Citizen
+INC01069,Assault,South Zone,2026-06-24,16:53,Medium,Officer
+INC01070,Medical_Emergency,East Side,2025-10-27,20:28,High,Camera
+INC01071,Medical_Emergency,Industrial Belt,2025-03-09,18:12,High,Citizen
+INC01072,Theft,South Zone,2025-03-20,21:06,Low,Citizen
+INC01073,Assault,Riverside,2025-07-29,19:33,Medium,Citizen
+INC01074,Accident,Industrial Belt,2025-05-16,12:30,Medium,Citizen
+INC01075,Theft,Riverside,2025-07-13,23:04,Low,Dispatch
+INC01076,Fire_Incident,North Zone,2025-12-10,16:26,High,Officer
+INC01077,Assault,Midtown,2026-06-27,11:53,High,Citizen
+INC01078,Medical_Emergency,West End,2025-11-10,16:10,High,Citizen
+INC01079,Theft,South Zone,2025-02-18,23:09,Medium,Citizen
+INC01080,Accident,Industrial Belt,2025-06-14,23:45,High,Citizen
+INC01081,Medical_Emergency,Industrial Belt,2025-06-07,17:10,Medium,Citizen
+INC01082,Accident,Industrial Belt,2026-03-28,17:16,Medium,Citizen
+INC01083,Theft,West End,2025-11-21,17:22,Low,Citizen
+INC01084,Theft,West End,2025-11-05,23:07,Low,Citizen
+INC01085,Theft,East Side,2026-04-15,20:59,Medium,Citizen
+INC01086,Accident,Industrial Belt,2026-06-04,21:21,High,Camera
+INC01087,Theft,East Side,2025-05-31,23:51,Medium,Citizen
+INC01088,Assault,Downtown,2025-02-11,20:08,Medium,Citizen
+INC01089,Medical_Emergency,South Zone,2026-04-02,17:22,Medium,Citizen
+INC01090,Theft,West End,2026-06-24,18:14,Medium,Citizen
+INC01091,Medical_Emergency,Downtown,2025-03-31,18:32,High,Citizen
+INC01092,Accident,South Zone,2025-02-27,18:58,High,Citizen
+INC01093,Medical_Emergency,Downtown,2026-01-14,22:24,High,Citizen
+INC01094,Theft,South Zone,2026-04-02,19:55,Low,Citizen
+INC01095,Accident,Midtown,2026-03-02,22:51,Medium,Citizen
+INC01096,Fire_Incident,Midtown,2026-03-11,18:46,High,Citizen
+INC01097,Theft,West End,2025-08-01,19:19,Medium,Dispatch
+INC01098,Assault,East Side,2026-01-20,09:05,Medium,Citizen
+INC01099,Assault,Midtown,2026-04-19,23:45,Medium,Citizen
+INC01100,Theft,Midtown,2026-05-18,20:02,Medium,Camera
+INC01101,Accident,North Zone,2026-04-20,23:14,Low,Camera
+INC01102,Theft,Downtown,2026-04-29,04:07,Medium,Citizen
+INC01103,Accident,East Side,2025-09-08,23:01,Low,Camera
+INC01104,Fire_Incident,East Side,2026-01-06,18:37,High,Officer
+INC01105,Accident,Midtown,2026-05-03,23:44,Low,Citizen
+INC01106,Theft,Riverside,2025-09-23,13:10,Low,Citizen
+INC01107,Accident,East Side,2026-01-01,22:10,Low,Citizen
+INC01108,Medical_Emergency,South Zone,2025-12-31,13:03,High,Citizen
+INC01109,Theft,West End,2025-07-18,15:49,Low,Camera
+INC01110,Theft,West End,2025-11-27,23:55,Medium,Camera
+INC01111,Theft,Riverside,2026-01-07,18:06,Medium,Camera
+INC01112,Accident,Downtown,2026-01-17,20:49,Medium,Citizen
+INC01113,Theft,Midtown,2025-08-12,23:09,Low,Camera
+INC01114,Accident,Midtown,2026-06-23,21:54,High,Camera
+INC01115,Medical_Emergency,Riverside,2026-03-04,19:29,Medium,Citizen
+INC01116,Theft,Downtown,2025-12-23,20:19,Medium,Citizen
+INC01117,Fire_Incident,South Zone,2026-06-20,23:48,High,Citizen
+INC01118,Accident,North Zone,2025-05-02,18:14,Low,Dispatch
+INC01119,Theft,Downtown,2025-05-09,20:13,Low,Dispatch
+INC01120,Accident,South Zone,2025-04-25,23:04,Low,Camera
+INC01121,Theft,Riverside,2025-04-21,23:02,Low,Officer
+INC01122,Theft,Midtown,2025-11-05,23:42,Low,Camera
+INC01123,Fire_Incident,Midtown,2025-07-30,22:37,High,Citizen
+INC01124,Theft,South Zone,2025-10-12,13:37,Medium,Citizen
+INC01125,Medical_Emergency,Midtown,2025-09-05,23:32,Medium,Citizen
+INC01126,Theft,West End,2025-08-11,13:45,Low,Dispatch
+INC01127,Accident,Downtown,2025-01-05,20:46,Low,Dispatch
+INC01128,Medical_Emergency,Midtown,2026-05-02,15:23,Medium,Citizen
+INC01129,Theft,Industrial Belt,2025-12-30,18:24,Medium,Citizen
+INC01130,Theft,North Zone,2025-11-18,20:07,Medium,Citizen
+INC01131,Accident,Downtown,2025-10-23,20:35,High,Citizen
+INC01132,Theft,South Zone,2025-10-18,21:29,Medium,Camera
+INC01133,Theft,Midtown,2026-02-22,23:18,Medium,Citizen
+INC01134,Medical_Emergency,Downtown,2026-05-03,21:43,High,Citizen
+INC01135,Assault,Industrial Belt,2025-04-18,17:25,High,Officer
+INC01136,Theft,Riverside,2026-02-09,23:25,Low,Camera
+INC01137,Theft,Midtown,2026-01-08,23:12,Medium,Citizen
+INC01138,Assault,Midtown,2025-08-27,12:53,High,Camera
+INC01139,Accident,North Zone,2025-10-07,21:48,High,Dispatch
+INC01140,Accident,South Zone,2026-02-19,22:31,High,Citizen
+INC01141,Theft,Riverside,2025-09-14,17:31,Medium,Citizen
+INC01142,Theft,Industrial Belt,2025-02-24,23:53,Low,Officer
+INC01143,Theft,Downtown,2025-12-01,18:09,Medium,Officer
+INC01144,Theft,Downtown,2026-06-17,19:49,Medium,Camera
+INC01145,Accident,North Zone,2026-05-18,18:32,Medium,Officer
+INC01146,Accident,Midtown,2025-01-19,19:48,Low,Dispatch
+INC01147,Theft,Midtown,2026-04-06,13:20,Medium,Citizen
+INC01148,Theft,Downtown,2025-11-07,11:56,Low,Officer
+INC01149,Accident,Downtown,2026-05-15,23:48,Low,Officer
+INC01150,Accident,East Side,2026-04-27,14:30,High,Dispatch
+INC01151,Assault,East Side,2026-05-22,14:37,High,Officer
+INC01152,Fire_Incident,South Zone,2025-11-25,08:03,High,Officer
+INC01153,Assault,Downtown,2025-01-28,15:48,High,Citizen
+INC01154,Fire_Incident,South Zone,2026-02-26,12:22,High,Officer
+INC01155,Accident,North Zone,2025-03-28,23:58,High,Citizen
+INC01156,Assault,North Zone,2025-01-21,23:34,High,Citizen
+INC01157,Assault,West End,2026-06-12,15:57,High,Citizen
+INC01158,Accident,Riverside,2025-11-21,23:24,High,Citizen
+INC01159,Medical_Emergency,West End,2025-04-13,23:44,Medium,Citizen
+INC01160,Accident,East Side,2025-12-14,17:10,High,Citizen
+INC01161,Theft,Industrial Belt,2025-03-19,06:53,Low,Citizen
+INC01162,Fire_Incident,Downtown,2026-02-16,23:51,High,Officer
+INC01163,Accident,Industrial Belt,2025-04-08,12:37,Medium,Citizen
+INC01164,Accident,West End,2026-03-14,10:13,Medium,Camera
+INC01165,Theft,West End,2025-11-04,23:27,Medium,Citizen
+INC01166,Accident,South Zone,2026-04-10,23:42,High,Citizen
+INC01167,Accident,Downtown,2025-07-11,23:36,Medium,Citizen
+INC01168,Accident,Industrial Belt,2026-04-24,21:17,High,Officer
+INC01169,Accident,West End,2026-03-21,21:59,High,Camera
+INC01170,Theft,Downtown,2026-04-19,23:09,Low,Citizen
+INC01171,Theft,Riverside,2026-03-22,22:26,Medium,Dispatch
+INC01172,Accident,Midtown,2026-02-27,20:17,Medium,Officer
+INC01173,Accident,North Zone,2026-02-20,19:15,Low,Citizen
+INC01174,Medical_Emergency,Downtown,2025-11-14,18:29,High,Officer
+INC01175,Accident,South Zone,2025-02-07,15:12,Low,Citizen
+INC01176,Medical_Emergency,Downtown,2025-10-12,17:42,Medium,Officer
+INC01177,Accident,Downtown,2025-01-21,10:03,Low,Citizen
+INC01178,Theft,North Zone,2026-02-21,18:57,Medium,Camera
+INC01179,Assault,Midtown,2025-05-24,14:15,Medium,Officer
+INC01180,Theft,East Side,2026-06-22,13:16,Medium,Dispatch
+INC01181,Theft,North Zone,2025-11-17,19:21,Medium,Camera
+INC01182,Fire_Incident,Riverside,2025-08-12,23:09,High,Citizen
+INC01183,Assault,Industrial Belt,2025-09-18,23:55,Medium,Officer
+INC01184,Fire_Incident,South Zone,2025-11-21,11:34,High,Officer
+INC01185,Theft,North Zone,2025-05-29,14:23,Medium,Camera
+INC01186,Theft,Midtown,2025-02-05,23:53,Low,Camera
+INC01187,Theft,Midtown,2026-01-29,14:19,Medium,Dispatch
+INC01188,Accident,Riverside,2025-08-31,17:54,Medium,Citizen
+INC01189,Assault,Midtown,2025-09-19,21:19,Medium,Dispatch
+INC01190,Theft,Riverside,2025-06-14,14:58,Medium,Officer
+INC01191,Accident,Midtown,2026-02-21,19:50,Low,Citizen
+INC01192,Medical_Emergency,Downtown,2026-05-19,12:30,High,Dispatch
+INC01193,Assault,South Zone,2025-04-13,15:52,Medium,Camera
+INC01194,Assault,East Side,2025-12-01,20:29,Medium,Camera
+INC01195,Theft,West End,2026-03-31,11:50,Low,Citizen
+INC01196,Theft,North Zone,2025-03-26,21:07,Low,Citizen
+INC01197,Accident,Riverside,2025-05-14,18:54,High,Camera
+INC01198,Assault,Midtown,2026-05-05,21:55,Medium,Citizen
+INC01199,Medical_Emergency,Riverside,2025-10-16,20:12,Medium,Citizen
+INC01200,Medical_Emergency,Downtown,2025-08-18,23:01,Medium,Dispatch
